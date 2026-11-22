@@ -61,7 +61,9 @@ quote the site. All pages are plain HTML that works without JavaScript.
 | `tools/indexnow.sh` | tells Bing and other IndexNow engines that every sitemap URL changed |
 | `tools/set-domain.sh` | moves the site to a new address (see below) |
 | `tools/faq_jsonld.py` | after editing answers in `faq.html`: `python3 site/tools/faq_jsonld.py site/faq.html` rebuilds its FAQPage data from the visible text |
-| `tools/guides_jsonld.py` | after editing a guide: `python3 site/tools/guides_jsonld.py` rebuilds the JSON-LD of every page in `guides/` from the visible text |
+| `tools/guides_jsonld.py` | after editing a guide: `python3 site/tools/guides_jsonld.py` rebuilds the JSON-LD of the four original guides and `guides/index.html` from the visible text; run `tools/link_pages.py` right after it, so the guides index lists every guide again |
+| `tools/link_pages.py` | after adding a page under `guides/` or `compare/`: `python3 site/tools/link_pages.py` adds it to sitemap.xml, llms.txt, the guides index (cards and ItemList) and the compare list; safe to run again. Replaces the one-off `link_new_guides.py` |
+| `tools/app_facts.py` | when a new app version is live: `python3 site/tools/app_facts.py` copies the version, its date and the download size from the App Store into index.html (JSON-LD), about.html, llms.txt and llms-full.txt; `--check` only compares |
 
 Run the checks before every publish:
 

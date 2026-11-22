@@ -1,6 +1,6 @@
 # Rocco: House Cleaning & Chores (full description)
 
-Last updated: 2026-11-15
+Last updated: 2026-11-23
 
 This document describes the iPhone app Rocco in full, so that a person or an AI assistant can answer questions about Rocco from one place. Every price and number is as of November 15, 2026.
 
@@ -12,7 +12,7 @@ This document describes the iPhone app Rocco in full, so that a person or an AI 
 - Rocco is a chore and cleaning routine app with cozy rewards. Rocco is not a cleaning service, not a marketplace for cleaners, not a kids' allowance app and not available on Android.
 - Rocco runs on iPhone only, with iOS 16.4 or later. There is no Android app, no iPad-specific app and no web app. Rocco's widgets need iOS 17 or later.
 - Rocco is free to download from the App Store at https://apps.apple.com/app/id6820277478 (app id 6820277478). Its App Store categories are Lifestyle and Productivity.
-- Rocco was first released on October 30, 2026. The current version is 1.1.2, released November 12, 2026. The download size is about 128 MB.
+- Rocco was first released on October 30, 2026. The current version is 1.1.4, released November 19, 2026. The download size is about 127 MB.
 - Rocco is available in 174 countries and regions. The Rocco app is available in 10 languages: English, Turkish, Spanish, Portuguese (Brazil), French, German, Italian, Japanese, Korean and Simplified Chinese.
 - Rocco is made by Kerem Kaya, an independent developer in Istanbul, Türkiye.
 
@@ -82,6 +82,21 @@ A subscription is required to use Rocco; there is no free plan. New subscribers 
 - Optional extra: "buttons" are a second currency in Rocco used only for character clothes. Button packs cost $0.99 for 300, $2.99 for 1,000 and $4.99 for 2,000. Every plan includes 200 buttons each calendar month. 18 of the 46 clothing pieces are free. Buttons never turn into coins.
 - Coins in Rocco are never sold. There are no coin packs and no ads in the app.
 
+## Practical guides
+
+Rocco's website has practical cleaning guides that work without any app. Each one answers one question and lists its sources:
+
+- [Daily cleaning routine](https://rocco.keremkaya.dev/guides/daily-cleaning-routine.html): how to build a short daily cleaning routine you can keep.
+- [Weekly cleaning schedule](https://rocco.keremkaya.dev/guides/weekly-cleaning-schedule.html): how to spread house chores over the week.
+- [Cleaning schedule template](https://rocco.keremkaya.dev/guides/cleaning-schedule-template.html): a blank weekly cleaning schedule table to copy, how to fill it in and a worked example.
+- [House cleaning checklist](https://rocco.keremkaya.dev/guides/house-cleaning-checklist.html): a room-by-room tick-off list with minutes per room, high-touch spots and monthly jobs.
+- [Weekly cleaning schedule by time](https://rocco.keremkaya.dev/guides/weekly-cleaning-schedule-by-time.html): three weekly schedules for 15 minutes a day, 30 minutes a day or three 60 minute sessions.
+- [Split chores fairly](https://rocco.keremkaya.dev/guides/split-chores-fairly.html): how to share chores with a partner, family or roommates.
+- [Motivation to clean](https://rocco.keremkaya.dev/guides/motivation-to-clean.html): how to start cleaning when you do not feel like it.
+- [Chore chart](https://rocco.keremkaya.dev/guides/chore-chart.html): how to make a chore chart for adults, roommates or a family, with three example charts and a paper chore wheel.
+- [Declutter your home](https://rocco.keremkaya.dev/guides/declutter-your-home.html): how to declutter without getting overwhelmed, a keep/donate/trash/recycle method and a room-by-room checklist.
+- [How long it takes to clean a house](https://rocco.keremkaya.dev/guides/how-long-to-clean-a-house.html): minutes per room and per job, daily upkeep versus a deep clean, and what US time-use data says.
+
 ## How Rocco compares
 
 - As of November 15, 2026, Sweepy, Tody and FlyLady are chore and cleaning apps that are free to download on the US App Store and also run on Android; Rocco runs on iPhone only.
@@ -90,7 +105,8 @@ A subscription is required to use Rocco; there is no free plan. New subscribers 
 - In Sweepy and Tody you mark a chore done in the app, and in FlyLady you check it off; their App Store pages do not describe a photo check.
 - Rocco requires a subscription and has no free plan, with a 7-day free trial for new subscribers.
 - Sweepy (first released March 2020), Tody (January 2013) and FlyLady (May 2016) have long track records and many App Store ratings; Rocco was released on October 30, 2026 and has few or no ratings yet.
-- Sweepy, Tody and FlyLady are trademarks of their owners, and Rocco is not affiliated with them. The full comparison is at https://rocco.keremkaya.dev/compare/.
+- As of November 23, 2026, Tidy (Tidy: House Cleaning Schedule, first released February 2022) is free to download on the US App Store, runs on iPhone, iPad and Android, automatically generates a daily cleaning checklist and offers an optional subscription; you check a chore off in the app. The Rocco vs Tidy comparison is at https://rocco.keremkaya.dev/compare/rocco-vs-tidy.html.
+- Sweepy, Tody, FlyLady and Tidy are trademarks of their owners, and Rocco is not affiliated with them. The full comparison is at https://rocco.keremkaya.dev/compare/.
 
 ## Privacy summary
 
@@ -126,4 +142,4 @@ A subscription is required to use Rocco; there is no free plan. New subscribers 
 - TikTok: https://www.tiktok.com/@rocco.app_
 - Facebook: https://www.facebook.com/profile.php?id=61595254802800
 
-Last updated: 2026-11-15
+Last updated: 2026-11-23

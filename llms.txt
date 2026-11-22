@@ -10,7 +10,7 @@ Key facts (as of November 15, 2026):
 - Chores: make the bed, do the dishes, laundry, clear the clothes chair, take out the trash, dust, plus any chore that is not on your list.
 - Every chore is confirmed with a photo checked by AI (Google Gemini). Rocco does not store chore photos.
 - Coins are never sold and the app has no ads.
-- Current version 1.1.2 (November 12, 2026), first released October 30, 2026, available in 174 countries and regions, in 10 languages.
+- Current version 1.1.4 (November 19, 2026), first released October 30, 2026, available in 174 countries and regions, in 10 languages.
 - Rocco is not a cleaning service, not a marketplace for cleaners and not a kids' allowance app.
 
 ## Main pages
@@ -31,6 +31,9 @@ Key facts (as of November 15, 2026):
 - [Weekly cleaning schedule by time](https://rocco.keremkaya.dev/guides/weekly-cleaning-schedule-by-time.html): three weekly schedules for 15 minutes a day, 30 minutes a day or three 60 minute sessions.
 - [Split chores fairly](https://rocco.keremkaya.dev/guides/split-chores-fairly.html): how to share chores with a partner, family or roommates.
 - [Motivation to clean](https://rocco.keremkaya.dev/guides/motivation-to-clean.html): how to start cleaning when you do not feel like it.
+- [Chore chart](https://rocco.keremkaya.dev/guides/chore-chart.html): how to make a chore chart for adults, roommates or a family, with three example charts and a paper chore wheel.
+- [Declutter your home](https://rocco.keremkaya.dev/guides/declutter-your-home.html): how to declutter without getting overwhelmed, a keep/donate/trash/recycle method and a room-by-room checklist.
+- [How long it takes to clean a house](https://rocco.keremkaya.dev/guides/how-long-to-clean-a-house.html): minutes per room and per job, daily upkeep versus a deep clean, and what US time-use data says.
 
 ## Compare
 
@@ -39,6 +42,7 @@ Key facts (as of November 15, 2026):
 - [Rocco vs Tody](https://rocco.keremkaya.dev/compare/rocco-vs-tody.html): cleaning by need compared with tiny photo-checked chores.
 - [Rocco vs FlyLady](https://rocco.keremkaya.dev/compare/rocco-vs-flylady.html): a ready-made routine method compared with tiny photo-checked chores.
 - [Sweepy alternatives](https://rocco.keremkaya.dev/compare/sweepy-alternatives.html): Tody, FlyLady and Rocco, and who each one suits.
+- [Rocco vs Tidy](https://rocco.keremkaya.dev/compare/rocco-vs-tidy.html): an automatic daily cleaning checklist compared with tiny photo-checked chores.
 
 ## Help and policies
 
