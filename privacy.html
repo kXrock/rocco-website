@@ -50,7 +50,7 @@
         "publisher": {
           "@id": "https://rocco.keremkaya.dev/#maker"
         },
-        "dateModified": "2026-11-21",
+        "dateModified": "2026-11-26",
         "breadcrumb": {
           "@id": "https://rocco.keremkaya.dev/privacy.html#breadcrumb"
         }
@@ -89,7 +89,7 @@
 
     <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective November 21, 2026</p>
+    <p class="meta">Effective November 26, 2026</p>
 
     <p>Rocco is an iPhone app that turns real house chores into a daily habit. This policy explains what the app collects, why,
       who helps us run it, how long we keep it and how you can delete it. Rocco is made by Kerem Kaya, an individual developer
@@ -177,7 +177,23 @@
         to your account when you sign in. We do not use the advertising identifier and we do not track you across other
         companies' apps or websites.</li>
       <li>Your IP address is not stored, and we do not use it to find your location.</li>
-      <li>When you delete your account, your usage events are deleted from PostHog too, within 30 days.</li>
+      <li>When you delete your account, your usage events are deleted from PostHog too, within 30 days. While deleting, we count
+        one last event that is not linked to your account: the screen you deleted from, your plan type, and how many days ago you
+        opened the account. It carries no account ID, name or device details, and it is not sent if you turned usage sharing off.</li>
+    </ul>
+
+    <h2 id="website">This website</h2>
+    <p>The website (rocco.keremkaya.dev) counts visits with PostHog (PostHog Inc., data stored on servers in the EU, in
+      Frankfurt, Germany) to learn which pages help people and how many tap the App Store link. It uses no cookies and puts nothing
+      on your device, so there is no cookie notice. Nothing is counted if your browser sends Do Not Track or Global Privacy Control.</p>
+    <ul>
+      <li><b>What is counted</b>: the page you view, the page you came from, when you leave a page, a tap on an App Store link
+        (which page and which link), and your browser, device type, screen size, language and approximate country. The site does not
+        record what you type or scroll, has no session recordings and shows no ads.</li>
+      <li>You are not given a lasting ID. PostHog tells visits apart with a one-way hash made on its servers that cannot be traced back
+        to you. We do not know who you are and do not link these visits to a Rocco account.</li>
+      <li>Your IP address is not stored; it is only used to work out your approximate country.</li>
+      <li>We keep this data only as long as the storage period of our PostHog plan.</li>
     </ul>
 
     <h2>What other people can see</h2>
@@ -210,7 +226,7 @@
       <li>Chore history for quick jobs (kind, latest name, days): until you delete your account.</li>
       <li>AI cost records (which feature was used, token counts and an estimated cost, never your photo, question or answer):
         linked to your account until you delete it, then kept without your account.</li>
-      <li>Usage events at PostHog: until you delete your account, and never longer than the storage period of our PostHog plan.
+      <li>Usage events at PostHog: until you delete your account, and never longer than the storage period of our PostHog plan. The one event counted while deleting stays for that storage period.
         Turning off "Share usage data" stops new events.</li>
       <li>Reports: until they are resolved, then only as long as needed to keep the community safe.</li>
       <li>Signing out removes the Ask Rocco conversation from your phone.</li>
@@ -219,7 +235,7 @@
     <h2>Deleting your account</h2>
     <p>In the app, go to <b>Settings &gt; Delete account</b>. This permanently deletes your account and all data above from our
       server (AI cost records stay, no longer linked to you), removes you from your friends' streets and your shared home, disconnects Sign in with Apple, deletes your
-      record at RevenueCat and deletes your usage events at PostHog (PostHog finishes this within 30 days). Deleting your account does not cancel an App Store subscription; cancel it in
+      record at RevenueCat and deletes your usage events at PostHog (PostHog finishes this within 30 days; see "Usage analytics" for the one event counted while deleting). Deleting your account does not cancel an App Store subscription; cancel it in
       <b>iPhone Settings &gt; Apple Account &gt; Subscriptions</b>. You can also email us to delete your data.</p>
 
     <h2>Children</h2>
@@ -262,5 +278,6 @@
       Rocco is made by Kerem Kaya, Istanbul, Türkiye.
     </footer>
   </div>
+  <script src="analytics.js" defer></script>
 </body>
 </html>

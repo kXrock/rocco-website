@@ -116,3 +116,11 @@ JSON-LD, sitemap, llms files, tools); then change `CNAME` and the DNS record.
       account can claim a subdomain of it.
 - [ ] App Store Connect: set the Marketing URL to `https://rocco.keremkaya.dev/`.
 - [ ] Link the website from the Instagram, TikTok and Facebook profiles.
+
+## Site analytics (PostHog, cookieless; not yet published as of 11-23)
+
+`analytics.js`: PostHog EU, same project as the app, public project key, `cookieless_mode: 'always'` (needs "cookieless
+server hash mode" on in the PostHog project settings, or events are ignored). Only `$pageview`, `$pageleave` and
+`site_app_store_click` leave (`before_send` drops anything else and adds `source: 'web'`); no autocapture, no recordings.
+`python3 site/tools/add_analytics.py` adds the script tag to every page (new pages too; `check.py` fails without it).
+The `go/` redirect page has no tag on purpose. Privacy policy section "This website" (`#website`) must stay in step.
