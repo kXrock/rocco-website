@@ -106,6 +106,7 @@ Rocco's website has practical cleaning guides that work without any app. Each on
 - Rocco requires a subscription and has no free plan, with a 7-day free trial for new subscribers.
 - Sweepy (first released March 2020), Tody (January 2013) and FlyLady (May 2016) have long track records and many App Store ratings; Rocco was released on October 30, 2026 and has few or no ratings yet.
 - As of November 23, 2026, Tidy (Tidy: House Cleaning Schedule, first released February 2022) is free to download on the US App Store, runs on iPhone, iPad and Android, automatically generates a daily cleaning checklist and offers an optional subscription; you check a chore off in the app. The Rocco vs Tidy comparison is at https://rocco.keremkaya.dev/compare/rocco-vs-tidy.html.
+- As of December 2, 2026, five iPhone apps use a photo to show a chore is done: Rocco (AI checks the photo, household chores), Chorsee (photo proof can be required for specific chores, families), Roomiz (photo proof of completion, roommates and families, also bills and a calendar), Chore Check (compares a child's photo with a parent's example photo) and ChoreSplit (AI photo verification, families). All are free to download on the US App Store; Rocco needs a subscription after a 7-day free trial. The comparison is at https://rocco.keremkaya.dev/compare/chore-apps-with-photo-proof.html.
 - Sweepy, Tody, FlyLady and Tidy are trademarks of their owners, and Rocco is not affiliated with them. The full comparison is at https://rocco.keremkaya.dev/compare/.
 
 ## Privacy summary

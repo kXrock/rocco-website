@@ -19,6 +19,7 @@ Public pages for the Rocco iPhone app, served by GitHub Pages from the public re
 | Compare: Rocco vs Tody | `compare/rocco-vs-tody.html` | https://rocco.keremkaya.dev/compare/rocco-vs-tody.html |
 | Compare: Rocco vs FlyLady | `compare/rocco-vs-flylady.html` | https://rocco.keremkaya.dev/compare/rocco-vs-flylady.html |
 | Compare: Sweepy alternatives | `compare/sweepy-alternatives.html` | https://rocco.keremkaya.dev/compare/sweepy-alternatives.html |
+| Quiz "How's your home doing?" (EN, TR) | `quiz.html`, `tr/quiz.html` (+ `quiz.css`, `quiz.js`, `quiz-data.js`; QR: `python3 tools/make_qr.py [pt]`; `pt` ve `quiz-data.js` `pt` alanı ASC'den gelince doldurulur) | https://rocco.keremkaya.dev/quiz.html |
 | Privacy Policy | `privacy.html` | https://rocco.keremkaya.dev/privacy.html |
 | Support | `support.html` | https://rocco.keremkaya.dev/support.html |
 | App Store redirect (noindex) | `go/index.html` | https://rocco.keremkaya.dev/go/ |

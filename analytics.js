@@ -1,5 +1,5 @@
 /* Rocco site analytics (PostHog EU, same project as the app, cookieless).
- * Sends only: $pageview, $pageleave and site_app_store_click. Every event carries source: 'web'.
+ * Sends only: $pageview, $pageleave, site_* events (site_app_store_click) and quiz_* events (quiz page: score, tier, who lives with you, what would help; never single answers). Every event carries source: 'web'.
  * No cookies, no localStorage, no autocapture, no session recording, no person profiles.
  * The project key is a public ingest key (never put a personal API key here).
  * cookieless_mode 'always' also needs "cookieless server hash mode" enabled in the PostHog project settings. */
@@ -22,11 +22,13 @@
     capture_pageleave: true,
     disable_session_recording: true,
     disable_surveys: true,
+    capture_dead_clicks: false,
+    capture_performance: false,
     person_profiles: 'identified_only',
     respect_dnt: true,
     /* keeps site data apart from app data: only web events, always tagged */
     before_send: function (e) {
-      if (!e || !(e.event === '$pageview' || e.event === '$pageleave' || String(e.event).indexOf('site_') === 0)) return null;
+      if (!e || !(e.event === '$pageview' || e.event === '$pageleave' || String(e.event).indexOf('site_') === 0 || String(e.event).indexOf('quiz_') === 0)) return null;
       e.properties = e.properties || {};
       e.properties.source = 'web';
       return e;

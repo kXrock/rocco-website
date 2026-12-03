@@ -20,6 +20,8 @@ Key facts (as of November 15, 2026):
 - [Pricing](https://rocco.keremkaya.dev/pricing.html): every plan and price, the 7-day free trial, how to cancel and how refunds work.
 - [FAQ](https://rocco.keremkaya.dev/faq.html): answers to common questions about Rocco, from devices and languages to photos and privacy.
 - [About](https://rocco.keremkaya.dev/about.html): who makes Rocco and why.
+- [How's your home doing? (quiz)](https://rocco.keremkaya.dev/quiz.html): eight quick questions, a score from 0 to 100 for how settled your cleaning routine is, and one small chore to try this week. Turkish version: https://rocco.keremkaya.dev/tr/quiz.html
+- [Winter Calendar](https://rocco.keremkaya.dev/winter.html): the limited-time winter season in the app, 15 boxes opened by doing real chores.
 
 ## Guides
 
@@ -43,6 +45,7 @@ Key facts (as of November 15, 2026):
 - [Rocco vs FlyLady](https://rocco.keremkaya.dev/compare/rocco-vs-flylady.html): a ready-made routine method compared with tiny photo-checked chores.
 - [Sweepy alternatives](https://rocco.keremkaya.dev/compare/sweepy-alternatives.html): Tody, FlyLady and Rocco, and who each one suits.
 - [Rocco vs Tidy](https://rocco.keremkaya.dev/compare/rocco-vs-tidy.html): an automatic daily cleaning checklist compared with tiny photo-checked chores.
+- [Chore apps with photo proof: five apps compared](https://rocco.keremkaya.dev/compare/chore-apps-with-photo-proof.html): chore apps that ask for a photo before a chore counts: who checks the photo, who each app is built for, free options and platforms.
 
 ## Help and policies
 
