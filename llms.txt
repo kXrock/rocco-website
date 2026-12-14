@@ -10,7 +10,7 @@ Key facts (as of November 15, 2026):
 - Chores: make the bed, do the dishes, laundry, clear the clothes chair, take out the trash, dust, plus any chore that is not on your list.
 - Every chore is confirmed with a photo checked by AI (Google Gemini). Rocco does not store chore photos.
 - Coins are never sold and the app has no ads.
-- Current version 1.1.4 (November 19, 2026), first released October 30, 2026, available in 174 countries and regions, in 10 languages.
+- Current version 1.2.1 (December 11, 2026), first released October 30, 2026, available in 174 countries and regions, in 10 languages.
 - Rocco is not a cleaning service, not a marketplace for cleaners and not a kids' allowance app.
 
 ## Main pages
@@ -46,6 +46,17 @@ Key facts (as of November 15, 2026):
 - [Sweepy alternatives](https://rocco.keremkaya.dev/compare/sweepy-alternatives.html): Tody, FlyLady and Rocco, and who each one suits.
 - [Rocco vs Tidy](https://rocco.keremkaya.dev/compare/rocco-vs-tidy.html): an automatic daily cleaning checklist compared with tiny photo-checked chores.
 - [Chore apps with photo proof: five apps compared](https://rocco.keremkaya.dev/compare/chore-apps-with-photo-proof.html): chore apps that ask for a photo before a chore counts: who checks the photo, who each app is built for, free options and platforms.
+
+## Questions this site answers
+
+- Is there a chore app where a photo proves the chore is done? [Chore apps with photo proof](https://rocco.keremkaya.dev/compare/chore-apps-with-photo-proof.html)
+- How do I split chores fairly with a partner, family or roommates? [Split chores fairly](https://rocco.keremkaya.dev/guides/split-chores-fairly.html)
+- How do I make a chore chart for adults? [Chore chart](https://rocco.keremkaya.dev/guides/chore-chart.html)
+- How do I build a cleaning routine I can keep? [Daily cleaning routine](https://rocco.keremkaya.dev/guides/daily-cleaning-routine.html)
+- How do I start cleaning when I do not feel like it? [Motivation to clean](https://rocco.keremkaya.dev/guides/motivation-to-clean.html)
+- How long does it take to clean a house? [How long to clean a house](https://rocco.keremkaya.dev/guides/how-long-to-clean-a-house.html)
+- What are good alternatives to Sweepy? [Sweepy alternatives](https://rocco.keremkaya.dev/compare/sweepy-alternatives.html)
+- How much does Rocco cost and is there a free trial? [Pricing](https://rocco.keremkaya.dev/pricing.html)
 
 ## Help and policies
 
