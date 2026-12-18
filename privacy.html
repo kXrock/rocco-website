@@ -50,7 +50,7 @@
         "publisher": {
           "@id": "https://rocco.keremkaya.dev/#maker"
         },
-        "dateModified": "2026-12-09",
+        "dateModified": "2026-12-18",
         "breadcrumb": {
           "@id": "https://rocco.keremkaya.dev/privacy.html#breadcrumb"
         }
@@ -89,7 +89,7 @@
 
     <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective November 26, 2026 (website section updated December 9, 2026)</p>
+    <p class="meta">Effective November 26, 2026 (website section updated December 18, 2026)</p>
 
     <p>Rocco is an iPhone app that turns real house chores into a daily habit. This policy explains what the app collects, why,
       who helps us run it, how long we keep it and how you can delete it. Rocco is made by Kerem Kaya, an individual developer
@@ -120,7 +120,7 @@
       <tr><td><b>Purchases</b>: subscription status, plan, renewal and expiry dates; for button packs, the store's purchase ID, product, date and whether it was refunded</td><td>To unlock the app while your subscription is active, and to add (or, after a refund, take back) the buttons you bought.</td></tr>
       <tr><td><b>Usage records for AI requests</b>: time, model and size of each photo check or Ask Rocco request</td><td>To limit daily use and control costs.</td></tr>
       <tr><td><b>Usage events</b>: short records of actions in the app, never their content. See "Usage analytics" below</td><td>To learn which parts of Rocco work and improve them. You can turn this off.</td></tr>
-      <tr><td><b>Ad measurement</b>: app opens and installs, that you signed in, purchases made through the App Store (such as a subscription, a free trial or a button pack), basic device details (such as device type and iOS version), your IP address, an anonymous app-install ID and, only if you allow tracking when iOS asks, your advertising identifier. See "Ad measurement" below</td><td>To tell whether a Rocco ad on Facebook or Instagram led to an install, so we can spend less on ads that do not work. You can turn this off.</td></tr>
+      <tr><td><b>Ad measurement</b>: app opens and installs, that you signed in, that you started a free trial or subscribed (with the product, currency and price), that you finished your first chore, basic device details (such as device type and iOS version), your IP address, an anonymous app-install ID and, only if you allow tracking when iOS asks, your advertising identifier. See "Ad measurement" below</td><td>To tell whether a Rocco ad on Facebook or Instagram led to an install, so we can spend less on ads that do not work. You can turn this off.</td></tr>
     </table>
     <p>We do not collect your location, contacts, browsing history or crash diagnostics. We read your advertising identifier
       only if you allow tracking (see "Ad measurement").
@@ -129,7 +129,7 @@
     <h2>Ad measurement</h2>
     <ul>
       <li>Rocco uses the Meta SDK (Meta Platforms, Inc.) so Meta can tell whether a Rocco ad you saw on Facebook or Instagram
-        led to an install, a sign-in or a subscription.</li>
+        led to an install, a sign-in, a free trial or a subscription. Rocco also tells Meta when you finish your first chore.</li>
       <li>After you sign in, iOS asks (once) whether Rocco may track you across other companies' apps and websites. If you
         choose <b>Ask App Not to Track</b>, Rocco does not read your advertising identifier. The events listed above are still
         sent, without that identifier, and Rocco does not link them to you.</li>
@@ -137,8 +137,6 @@
         You can change this at any time in iPhone Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
       <li>Rocco starts the Meta SDK only after you sign in and your own "Share usage data" choice has been read (if you turned it off
         on another phone, that choice follows your account). If it is off, nothing is sent to Meta, whatever you chose in iOS.</li>
-      <li>Free-trial and subscription events also reach Meta through RevenueCat, our subscription service. They are matched only
-        with Meta's anonymous app-install ID, never your name or email, and they are not sent if "Share usage data" is off.</li>
       <li>Meta never receives your name, photos, Ask Rocco conversations, friend codes or home codes. Meta's own policy applies to
         what it receives: <a href="https://www.facebook.com/privacy/policy/">facebook.com/privacy/policy</a>.</li>
     </ul>
@@ -190,7 +188,7 @@
       on your device, so there is no cookie notice. Nothing is counted if your browser sends Do Not Track or Global Privacy Control.</p>
     <ul>
       <li><b>What is counted</b>: the page you view, the page you came from, when you leave a page (with how far down the page you scrolled), a tap on an App Store link
-        (which page and which link), and your browser, device type, screen size, language and approximate country. The site does not
+        (which page and which link), a visit through one of our YouTube links (which link),  and your browser, device type, screen size, language and approximate country. The site does not
         record what you type, has no session recordings and shows no ads.</li>
       <li><b>The quiz</b> (rocco.keremkaya.dev/quiz): when you finish, we count your score, your result level and two group answers (who you live with and what would help most), plus whether you tap Share, Save or the App Store link. Single answers are never sent, and nothing from the quiz is linked to a Rocco account. The share card is drawn on your device and contains no answers.</li>
       <li>You are not given a lasting ID. PostHog tells visits apart with a one-way hash made on its servers that cannot be traced back
@@ -216,7 +214,7 @@
       <tr><td>Google (Gemini API, Google Sign-In)</td><td>Checks chore photos, answers Ask Rocco, and signs you in if you choose Google.</td></tr>
       <tr><td>Apple (Sign in with Apple, App Store)</td><td>Signs you in if you choose Apple and handles all payments. We never see your payment details.</td></tr>
       <tr><td>RevenueCat</td><td>Keeps track of your subscription and button pack purchases. It receives your purchase information and an account ID, not your name or photos.</td></tr>
-      <tr><td>Meta Platforms, Inc. (Meta SDK)</td><td>Measures whether a Rocco ad on Facebook or Instagram led to an install, a sign-in or a subscription. See "Ad measurement" above.</td></tr>
+      <tr><td>Meta Platforms, Inc. (Meta SDK)</td><td>Measures whether a Rocco ad on Facebook or Instagram led to an install, a sign-in, a free trial or a subscription, and that you finished your first chore. See "Ad measurement" above.</td></tr>
       <tr><td>PostHog (servers in the EU, Frankfurt)</td><td>Counts how the app is used (product analytics). It receives the usage events described above and an account ID, never your name, conversations, photos or codes.</td></tr>
     </table>
     <p>These services process data only to provide their part of Rocco. We do not sell your personal information. The only

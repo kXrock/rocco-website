@@ -124,4 +124,4 @@ JSON-LD, sitemap, llms files, tools); then change `CNAME` and the DNS record.
 server hash mode" on in the PostHog project settings, or events are ignored). Only `$pageview`, `$pageleave` and
 `site_app_store_click` leave (`before_send` drops anything else and adds `source: 'web'`); no autocapture, no recordings.
 `python3 site/tools/add_analytics.py` adds the script tag to every page (new pages too; `check.py` fails without it).
-The `go/` redirect page has no tag on purpose. Privacy policy section "This website" (`#website`) must stay in step.
+The `go/` redirect page has no tag on purpose. `yt/` (YouTube bridge, noindex, disallowed in robots) sends one anonymous `site_youtube_click` event straight to PostHog (no analytics.js; props `yt_link` profile|video, `yt_video`, `ct`) and redirects to the App Store with `ct=youtube` (profile) or `ct=yt-<video>`; DNT/GPC skip the event, not the redirect. Privacy policy section "This website" (`#website`) must stay in step.

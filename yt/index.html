@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rocco: House Cleaning &amp; Chores</title>
+  <meta name="robots" content="noindex">
+  <noscript><meta http-equiv="refresh" content="0; url=https://apps.apple.com/app/id6820277478?pt=129392602&amp;ct=youtube&amp;mt=8"></noscript>
+  <link rel="icon" href="../favicon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <img src="../icon.png" alt="Rocco app icon">
+      <h1>Opening the App Store</h1>
+      <p>If nothing happens, tap the button below.</p>
+      <a class="store" id="store" href="https://apps.apple.com/app/id6820277478?pt=129392602&amp;ct=youtube&amp;mt=8"><img src="../app-store-badge.svg" alt="Download Rocco on the App Store"></a>
+    </section>
+  </div>
+  <script>
+  /* YouTube bridge: counts one anonymous "site_youtube_click" (PostHog EU, no cookies, no storage, no person profile),
+   * then sends the visitor to the App Store with a campaign tag (ct) for App Analytics.
+   * /yt/ = channel profile link (ct=youtube); /yt/?v=<video> = link in that video's description (ct=yt-<video>).
+   * Nothing is counted when the browser sends Do Not Track or Global Privacy Control; the redirect still works. */
+  (function () {
+    'use strict';
+    var q = new URLSearchParams(location.search);
+    var v = (q.get('v') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 24);
+    var ct = v ? 'yt-' + v : 'youtube';
+    var dest = 'https://apps.apple.com/app/id6820277478?pt=129392602&ct=' + ct + '&mt=8';
+    var a = document.getElementById('store');
+    if (a) a.href = dest;
+    var nav = window.navigator || {};
+    var optOut = nav.doNotTrack === '1' || window.doNotTrack === '1' || nav.globalPrivacyControl === true;
+    try {
+      if (!optOut) {
+        var id = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : String(Math.random()).slice(2) + String(Date.now());
+        var body = JSON.stringify({
+          api_key: 'phc_CSgBGm8e6G2tkbvEvxHbiykm3DW95dP9MQUe27Avse3t',
+          event: 'site_youtube_click',
+          distinct_id: id,
+          properties: {
+            source: 'web',
+            $process_person_profile: false,
+            $host: location.host,
+            $pathname: location.pathname,
+            $current_url: location.origin + location.pathname,
+            yt_link: v ? 'video' : 'profile',
+            yt_video: v || null,
+            ct: ct
+          }
+        });
+        var url = 'https://eu.i.posthog.com/i/v0/e/';
+        var sent = nav.sendBeacon && nav.sendBeacon(url, body);
+        if (!sent && window.fetch) fetch(url, { method: 'POST', body: body, keepalive: true, headers: { 'Content-Type': 'text/plain' } });
+      }
+    } catch (e) { /* counting must never block the redirect */ }
+    setTimeout(function () { location.replace(dest); }, 120);
+  }());
+  </script>
+</body>
+</html>

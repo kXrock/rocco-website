@@ -26,10 +26,12 @@ User-agent: CCBot
 User-agent: meta-externalagent
 Allow: /
 Disallow: /go/
+Disallow: /yt/
 
 # Everyone else
 User-agent: *
 Allow: /
 Disallow: /go/
+Disallow: /yt/
 
 Sitemap: https://rocco.keremkaya.dev/sitemap.xml

@@ -7,7 +7,7 @@ window.QUIZ_DATA = {
   appUrl: "https://apps.apple.com/app/id6820277478",
   /* App Store Connect provider token for campaign links (pt). Empty until Deniz/the founder gives it; links then carry ct only. */
   pt: "129392602",
-  ctMap: { instagram: "quiz-ig", ig: "quiz-ig", tiktok: "quiz-tt", tt: "quiz-tt", share: "quiz-share", meta: "quiz-meta", facebook: "quiz-meta", fb: "quiz-meta" },
+  ctMap: { instagram: "quiz-ig", ig: "quiz-ig", tiktok: "quiz-tt", tt: "quiz-tt", share: "quiz-share", meta: "quiz-meta", facebook: "quiz-meta", fb: "quiz-meta", youtube: "quiz-yt", yt: "quiz-yt" },
   ctDefault: "quiz-site",
   shareHost: "rocco.keremkaya.dev/quiz",
   en: {
