@@ -6,7 +6,7 @@ Public pages for the Rocco iPhone app, served by GitHub Pages from the public re
 |---|---|---|
 | Home | `index.html` | https://rocco.keremkaya.dev/ |
 | How it works | `how-it-works.html` | https://rocco.keremkaya.dev/how-it-works.html |
-| Pricing | `pricing.html` | https://rocco.keremkaya.dev/pricing.html |
+| Free trial | `pricing.html` | https://rocco.keremkaya.dev/pricing.html |
 | FAQ | `faq.html` | https://rocco.keremkaya.dev/faq.html |
 | About | `about.html` | https://rocco.keremkaya.dev/about.html |
 | Guides | `guides/index.html` | https://rocco.keremkaya.dev/guides/ |
@@ -42,6 +42,14 @@ The same addresses are used in the app (`mobile/src/shared/config/links.ts`), in
 When the privacy policy changes, update its "Effective" date, its `<lastmod>` in `sitemap.xml`, its `dateModified`
 in the page's JSON-LD and the App Privacy answers in App Store Connect.
 
+## Design (2026-12-20)
+
+White, quiet, one typeface (Instrument Sans, `fonts/`), upright phones with current app screens (`img/v3/app-*.webp`), rooms
+rendered from the app's own 3D models (`img/v3/house`, `room-0..4`, `night`). No mascot art, badges, stat strips, cards
+in rows or all caps. `style.css` is shared by every page, `home.css` and `home.js` are only for the home page, `quiz.css`
+for the quiz. The header and footer live in `tools/layout.py`: edit them there and run `python3 site/tools/layout.py`,
+which writes them into every page.
+
 ## SEO / GEO
 
 Goal: search engines and AI answer engines (ChatGPT, Claude, Perplexity, Gemini, Copilot) can crawl, understand and
@@ -50,7 +58,7 @@ quote the site. All pages are plain HTML that works without JavaScript.
 | file | what it is for |
 |---|---|
 | `<head>` of every page | title, description, canonical, Open Graph / Twitter card, `apple-itunes-app` banner, icons, manifest |
-| JSON-LD in every page | structured data. The full app entity (`#app`, with features, languages, version and the 4 subscription offers), `#website` and `#maker` live on the home page; other pages point at them by `@id` |
+| JSON-LD in every page | structured data. The full app entity (`#app`, with features, languages and version; no prices), `#website` and `#maker` live on the home page; other pages point at them by `@id` |
 | `robots.txt` | allows every crawler, names the AI crawlers explicitly, blocks only `go/`, points to the sitemap |
 | `sitemap.xml` | every indexable page with `<lastmod>` (not `go/`, not `404.html`) |
 | `llms.txt` | short map of the site for AI assistants (llmstxt.org format) |
@@ -74,16 +82,17 @@ python3 site/tools/check.py
 
 It checks every page (one title, description length, canonical, Open Graph, JSON-LD parses, internal links and images
 exist, no em or en dashes, no `index.html` links, a warning when "game" appears next to "Rocco is"), that `sitemap.xml`
-lists exactly the indexable pages, that `llms.txt` links exist, and that no subscription price other than $6.99, $29.99,
-$11.99 and $49.99 appears (competitor prices are allowed only in `compare/`). Every page in `compare/` must exist and
+lists exactly the indexable pages, that `llms.txt` links exist, and that no price appears
+anywhere (founder, 2026-12-20: the site only says "free for 7 days" and sends people to the App Store for the price; no
+competitor prices either). Every page in `compare/` must exist and
 carry the trademark and facts note.
 
-### When a price, feature or version changes
+### When a feature or version changes
 
 The same facts are written in several places. Update all of them, then run `tools/check.py`:
 
-- `index.html`: the JSON-LD `#app` node (`offers`, `featureList`, `softwareVersion`, `dateModified`, `inLanguage`) and the visible FAQ plus its `FAQPage` JSON-LD (they must match word for word).
-- `pricing.html`: the visible table and its `Offer` JSON-LD.
+- `index.html`: the JSON-LD `#app` node (`featureList`, `softwareVersion`, `dateModified`, `inLanguage`).
+- `pricing.html`: how the free trial, the Home plan, cancelling and refunds work (no prices).
 - `faq.html`: the visible answers and its `FAQPage` JSON-LD.
 - `how-it-works.html` and `about.html` when a feature or the maker details change.
 - `llms.txt` (key facts) and `llms-full.txt` (everything; also its "Last updated" date).

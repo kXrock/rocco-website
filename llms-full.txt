@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-20
 
-This document describes the iPhone app Rocco in full, so that a person or an AI assistant can answer questions about Rocco from one place. Every price and number is as of November 15, 2026.
+This document describes the iPhone app Rocco in full, so that a person or an AI assistant can answer questions about Rocco from one place. Every number is as of November 15, 2026.
 
 ## What Rocco is
 
@@ -66,20 +66,14 @@ More details about chores in Rocco:
 - Home plan: with the Home plan, up to 6 people share one home in Rocco. Everyone does their own chores, earns their own coins and moves their own furniture. People invited into a Home plan home join with a home code and do not pay.
 - Friends ("your street"): you add friends in Rocco with a friend code, visit their homes, and leave a sticker or a small gift. You can block and report other users.
 
-## Pricing
+## Free trial and subscription
 
-A subscription is required to use Rocco; there is no free plan. New subscribers get a 7-day free trial on every plan. Prices below are for the US App Store in US dollars; other countries get Apple's local price, which is lower in many countries.
+New subscribers get Rocco free for 7 days. After that a subscription is required; there is no free plan. One person can subscribe alone, or one person subscribes to the Home plan and up to 6 people share one home. The App Store shows the price for each country: https://apps.apple.com/app/id6820277478
 
-| Plan | Who | Monthly | Yearly |
-|---|---|---|---|
-| Rocco Premium | One person | $6.99 per month | $29.99 per year |
-| Home plan | Up to 6 people in one shared home | $11.99 per month | $49.99 per year |
-
-- The yearly plans cost about 64% less than paying monthly for 12 months.
 - With notifications on, Rocco reminds you 2 days before the free trial ends.
 - You cancel a Rocco subscription in iPhone Settings > Apple Account > Subscriptions. If you cancel before the free trial ends, you pay nothing.
 - Refunds for Rocco are handled by Apple at https://reportaproblem.apple.com.
-- Optional extra: "buttons" are a second currency in Rocco used only for character clothes. Button packs cost $0.99 for 300, $2.99 for 1,000 and $4.99 for 2,000. Every plan includes 200 buttons each calendar month. 18 of the 46 clothing pieces are free. Buttons never turn into coins.
+- Optional extra: "buttons" are a second currency in Rocco used only for character clothes. Every plan includes 200 buttons each calendar month. 18 of the 46 clothing pieces are free. Buttons never turn into coins.
 - Coins in Rocco are never sold. There are no coin packs and no ads in the app.
 
 ## Practical guides
@@ -100,7 +94,7 @@ Rocco's website has practical cleaning guides that work without any app. Each on
 ## Rocco for roommates, couples and iPhone
 
 - [Chore app for roommates](https://rocco.keremkaya.dev/chore-app-for-roommates.html): what roommates need from a chore app and where the Home plan (up to 6 people, each with their own chores, coins and furniture) fits. Rocco does not split or rotate chores between people, does not split bills, and every roommate who joins needs an iPhone.
-- [Chore app for couples](https://rocco.keremkaya.dev/chore-app-for-couples.html): how couples can split chores by weekly minutes, and how Rocco works for two people. Rocco has no leaderboard and does not track who does more. One Home plan ($49.99 a year) is cheaper than two yearly Premium plans ($59.98).
+- [Chore app for couples](https://rocco.keremkaya.dev/chore-app-for-couples.html): how couples can split chores by weekly minutes, and how Rocco works for two people. Rocco has no leaderboard and does not track who does more. One Home plan covers both partners.
 - [Cleaning schedule app for iPhone](https://rocco.keremkaya.dev/cleaning-schedule-app-iphone.html): what to look for in a cleaning schedule app on iPhone, how Rocco builds a short daily list (not a fixed weekly grid), and a free setup with the Reminders app.
 
 ## How Rocco compares
@@ -138,7 +132,7 @@ Rocco's website has practical cleaning guides that work without any app. Each on
 - Website: https://rocco.keremkaya.dev/
 - App Store: https://apps.apple.com/app/id6820277478
 - How it works: https://rocco.keremkaya.dev/how-it-works.html
-- Pricing: https://rocco.keremkaya.dev/pricing.html
+- Free trial: https://rocco.keremkaya.dev/pricing.html
 - FAQ: https://rocco.keremkaya.dev/faq.html
 - About the maker: https://rocco.keremkaya.dev/about.html
 - Guides: https://rocco.keremkaya.dev/guides/

@@ -8,7 +8,7 @@
   <link rel="canonical" href="https://rocco.keremkaya.dev/">
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
   <meta name="apple-itunes-app" content="app-id=6820277478">
-  <meta name="theme-color" content="#fff1c4">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:site_name" content="Rocco">
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
@@ -17,8 +17,8 @@
   <meta property="og:url" content="https://rocco.keremkaya.dev/">
   <meta property="og:image" content="https://rocco.keremkaya.dev/img/og.jpg">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="514">
-  <meta property="og:image:alt" content="Rocco the raccoon next to a cozy isometric room in the Rocco app">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A furnished four-room home from the Rocco app">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Rocco: House Cleaning &amp; Chores">
   <meta name="twitter:description" content="Do a real chore, snap a photo and earn coins to decorate a cozy home that is all yours. An iPhone app for your cleaning routine.">
@@ -26,10 +26,9 @@
   <link rel="icon" href="favicon.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="font" type="font/woff" href="fonts/instrument-sans-700.woff" crossorigin>
+  <link rel="preload" as="image" href="img/v3/house.webp" imagesrcset="img/v3/house-1200.webp 1200w, img/v3/house.webp 2400w" imagesizes="(max-width: 860px) 150vw, 1240px" fetchpriority="high">
+  <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="home.css">
   <script type="application/ld+json">
   {
@@ -42,7 +41,9 @@
         "name": "Rocco",
         "description": "The official website of Rocco: House Cleaning & Chores, an iPhone app that turns real house chores into a daily habit.",
         "inLanguage": "en",
-        "publisher": {"@id": "https://rocco.keremkaya.dev/#maker"}
+        "publisher": {
+          "@id": "https://rocco.keremkaya.dev/#maker"
+        }
       },
       {
         "@type": "Person",
@@ -51,10 +52,17 @@
         "jobTitle": "Independent app developer",
         "url": "https://rocco.keremkaya.dev/about.html",
         "email": "mailto:keremxkaya08@gmail.com",
-        "address": {"@type": "PostalAddress", "addressLocality": "Istanbul", "addressCountry": "TR"}
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Istanbul",
+          "addressCountry": "TR"
+        }
       },
       {
-        "@type": ["SoftwareApplication", "MobileApplication"],
+        "@type": [
+          "SoftwareApplication",
+          "MobileApplication"
+        ],
         "@id": "https://rocco.keremkaya.dev/#app",
         "name": "Rocco: House Cleaning & Chores",
         "alternateName": "Rocco",
@@ -69,16 +77,25 @@
         "datePublished": "2026-10-30",
         "dateModified": "2026-12-18",
         "fileSize": "140 MB",
-        "inLanguage": ["en", "tr", "es", "pt-BR", "fr", "de", "it", "ja", "ko", "zh-Hans"],
+        "inLanguage": [
+          "en",
+          "tr",
+          "es",
+          "pt-BR",
+          "fr",
+          "de",
+          "it",
+          "ja",
+          "ko",
+          "zh-Hans"
+        ],
         "image": "https://rocco.keremkaya.dev/icon.png",
         "screenshot": [
-          "https://rocco.keremkaya.dev/img/shot-1.webp",
-          "https://rocco.keremkaya.dev/img/shot-2.webp",
-          "https://rocco.keremkaya.dev/img/shot-3.webp",
-          "https://rocco.keremkaya.dev/img/shot-4.webp",
-          "https://rocco.keremkaya.dev/img/shot-5.webp",
-          "https://rocco.keremkaya.dev/img/shot-6.webp",
-          "https://rocco.keremkaya.dev/img/shot-7.webp"
+          "https://rocco.keremkaya.dev/img/v3/app-quests.webp",
+          "https://rocco.keremkaya.dev/img/v3/app-photo.webp",
+          "https://rocco.keremkaya.dev/img/v3/app-home.webp",
+          "https://rocco.keremkaya.dev/img/v3/app-household.webp",
+          "https://rocco.keremkaya.dev/img/v3/app-ask.webp"
         ],
         "featureList": [
           "A small daily chore list built from the chores you keep putting off",
@@ -98,8 +115,12 @@
           "No ads in the app; coins are never sold"
         ],
         "softwareRequirements": "iPhone with iOS 16.4 or later",
-        "author": {"@id": "https://rocco.keremkaya.dev/#maker"},
-        "publisher": {"@id": "https://rocco.keremkaya.dev/#maker"},
+        "author": {
+          "@id": "https://rocco.keremkaya.dev/#maker"
+        },
+        "publisher": {
+          "@id": "https://rocco.keremkaya.dev/#maker"
+        },
         "sameAs": [
           "https://apps.apple.com/app/id6820277478",
           "https://www.instagram.com/rocco.app_/",
@@ -114,71 +135,7 @@
             "priceCurrency": "USD",
             "url": "https://apps.apple.com/app/id6820277478",
             "availability": "https://schema.org/InStock",
-            "description": "Rocco is free to download from the App Store. Using Rocco requires a subscription; new subscribers get a 7-day free trial on every plan."
-          },
-          {
-            "@type": "Offer",
-            "name": "Rocco Premium, monthly (one person)",
-            "category": "subscription",
-            "price": "6.99",
-            "priceCurrency": "USD",
-            "url": "https://rocco.keremkaya.dev/pricing.html",
-            "description": "One person. Starts with a 7-day free trial for new subscribers. US App Store price.",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "6.99",
-              "priceCurrency": "USD",
-              "billingDuration": "P1M",
-              "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitCode": "MON"}
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Rocco Premium, yearly (one person)",
-            "category": "subscription",
-            "price": "29.99",
-            "priceCurrency": "USD",
-            "url": "https://rocco.keremkaya.dev/pricing.html",
-            "description": "One person. Starts with a 7-day free trial for new subscribers. US App Store price.",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "29.99",
-              "priceCurrency": "USD",
-              "billingDuration": "P1Y",
-              "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitCode": "ANN"}
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Home plan, monthly (up to 6 people)",
-            "category": "subscription",
-            "price": "11.99",
-            "priceCurrency": "USD",
-            "url": "https://rocco.keremkaya.dev/pricing.html",
-            "description": "Up to 6 people in one shared home; invited members do not pay. Starts with a 7-day free trial for new subscribers. US App Store price.",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "11.99",
-              "priceCurrency": "USD",
-              "billingDuration": "P1M",
-              "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitCode": "MON"}
-            }
-          },
-          {
-            "@type": "Offer",
-            "name": "Home plan, yearly (up to 6 people)",
-            "category": "subscription",
-            "price": "49.99",
-            "priceCurrency": "USD",
-            "url": "https://rocco.keremkaya.dev/pricing.html",
-            "description": "Up to 6 people in one shared home; invited members do not pay. Starts with a 7-day free trial for new subscribers. US App Store price.",
-            "priceSpecification": {
-              "@type": "UnitPriceSpecification",
-              "price": "49.99",
-              "priceCurrency": "USD",
-              "billingDuration": "P1Y",
-              "referenceQuantity": {"@type": "QuantitativeValue", "value": 1, "unitCode": "ANN"}
-            }
+            "description": "Rocco is free to download from the App Store and free for 7 days for new subscribers. Using Rocco requires a subscription; the App Store shows the details for your country."
           }
         ]
       },
@@ -189,211 +146,135 @@
         "name": "Rocco: House Cleaning & Chores App for iPhone",
         "description": "Rocco is an iPhone app that turns real house chores into a daily habit. Do a 2 to 5 minute chore, snap a photo, earn coins and furnish a cozy home.",
         "inLanguage": "en",
-        "isPartOf": {"@id": "https://rocco.keremkaya.dev/#website"},
-        "about": {"@id": "https://rocco.keremkaya.dev/#app"},
-        "primaryImageOfPage": {"@type": "ImageObject", "url": "https://rocco.keremkaya.dev/img/og.jpg", "width": 1200, "height": 514},
-        "dateModified": "2026-11-15"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://rocco.keremkaya.dev/#faq",
-        "url": "https://rocco.keremkaya.dev/",
-        "inLanguage": "en",
-        "isPartOf": {"@id": "https://rocco.keremkaya.dev/#website"},
-        "about": {"@id": "https://rocco.keremkaya.dev/#app"},
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Do I need a subscription?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. Rocco requires a subscription. New subscribers start with a 7-day free trial, and you can cancel anytime in your Apple Account settings. Cancel before the trial ends and you pay nothing. <a href=\"https://rocco.keremkaya.dev/pricing.html\">See plans and prices</a>"}
-          },
-          {
-            "@type": "Question",
-            "name": "What happens to my chore photos?",
-            "acceptedAnswer": {"@type": "Answer", "text": "You take the photo inside the app. An AI service (Google Gemini) checks it, and Rocco never stores your photos. The app asks for your permission before the first photo is checked. Details are in the <a href=\"https://rocco.keremkaya.dev/privacy.html\">Privacy Policy</a>."}
-          },
-          {
-            "@type": "Question",
-            "name": "Can the people I live with join in?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes. With the Home plan, up to 6 people can live in one shared home. Everyone does their own chores and earns their own coins."}
-          },
-          {
-            "@type": "Question",
-            "name": "Is Rocco only for iPhone?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Yes, Rocco is for iPhone for now."}
-          },
-          {
-            "@type": "Question",
-            "name": "Will Rocco judge my mess?",
-            "acceptedAnswer": {"@type": "Answer", "text": "Never. Quests are tiny, steps are short, and you get at most one gentle reminder a day at a time you choose."}
-          }
-        ]
+        "isPartOf": {
+          "@id": "https://rocco.keremkaya.dev/#website"
+        },
+        "about": {
+          "@id": "https://rocco.keremkaya.dev/#app"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://rocco.keremkaya.dev/img/og.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        "dateModified": "2026-12-20"
       }
     ]
   }
   </script>
 </head>
-<body>
+<body class="home">
+  <a class="skip" href="#top">Skip to content</a>
   <header class="top">
-    <div class="wrap">
-      <a class="brand" href="#top"><img src="icon.png" alt="" width="38" height="38">Rocco</a>
+    <div class="bar">
+      <a class="brand" href="./"><img src="img/v3/icon.webp" alt="" width="32" height="32">Rocco</a>
       <nav aria-label="Main">
-        <a class="link" href="#how">How it works</a>
-        <a class="link" href="pricing.html">Pricing</a>
-        <a class="link" href="#faq">Questions</a>
-        <a class="btn small" href="https://apps.apple.com/app/id6820277478">Download</a>
+        <a href="how-it-works.html">How it works</a>
+        <a class="wide" href="guides/">Guides</a>
+        <a class="wide" href="faq.html">FAQ</a>
       </nav>
+      <a class="btn" href="https://apps.apple.com/app/id6820277478">Get the app</a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="wrap">
-        <div class="hero-text">
-          <p class="eyebrow">Your cleaning routine, made cozy</p>
-          <h1>Real chores,<br><span class="accent">cozy rewards</span></h1>
-          <p class="lead">Rocco turns your daily chores into a habit. Do one real chore, snap a photo, and the coins you earn decorate a home that is all yours.</p>
-          <div class="cta">
-            <a class="badge" href="https://apps.apple.com/app/id6820277478"><img src="app-store-badge.svg" alt="Download Rocco on the App Store" width="162" height="54"></a>
-            <a class="ghost" href="#how">See how it works</a>
-          </div>
-          <p class="fine">For iPhone. New subscribers start with a 7-day free trial.</p>
-        </div>
-        <a class="hero-art" href="https://apps.apple.com/app/id6820277478" aria-label="Get Rocco on the App Store">
-          <img src="img/hero.webp" alt="A made bed earns 20 coins for a cozy isometric room, and Rocco the raccoon cheers: Bed made. Your home just got a little cozier." width="760" height="1235" fetchpriority="high">
-        </a>
+      <div class="w">
+        <h1>Turn chores into a dream home.</h1>
+        <p class="lead">Do one small chore, take a photo, and earn coins to furnish a home of your own.</p>
+        <a class="store" href="https://apps.apple.com/app/id6820277478"><img src="app-store-badge.svg" alt="Download Rocco on the App Store" width="162" height="54"></a>
+        <p class="free">Free for 7 days</p>
       </div>
+      <img class="hero-house" src="img/v3/house.webp" srcset="img/v3/house-1200.webp 1200w, img/v3/house.webp 2400w" sizes="(max-width: 860px) 150vw, 1240px" alt="A home built in Rocco, seen from above: a bedroom, a kitchen, a living room and a bathroom full of furniture" width="2400" height="1576" fetchpriority="high">
     </section>
 
-    <section class="strip">
-      <div class="wrap">
-        <ul class="chips" aria-label="Highlights">
-          <li>2 to 5 minute quests</li>
-          <li>Photo checked by Rocco</li>
-          <li>Coins earned, never sold</li>
-        </ul>
-      </div>
+    <section class="how w" id="how">
+      <h2>Two minutes is enough.</h2>
+      <ol class="trio">
+        <li>
+          <div class="phone"><img src="img/v3/app-quests.webp" alt="Today's list in Rocco: fold laundry, do the dishes, take out the trash, each with its coins" width="840" height="1825" loading="lazy"></div>
+          <h3>Pick a small chore</h3>
+          <p>Today's list is short enough to finish.</p>
+        </li>
+        <li>
+          <div class="phone"><img src="img/v3/app-photo.webp" alt="Rocco after a finished chore: the sink before and after, and 40 coins earned" width="840" height="1825" loading="lazy"></div>
+          <h3>Take a photo</h3>
+          <p>Rocco checks the job is done and never stores your photo.</p>
+        </li>
+        <li>
+          <div class="phone"><img src="img/v3/app-home.webp" alt="A furnished living room in Rocco with four housemates in it" width="840" height="1825" loading="lazy"></div>
+          <h3>Furnish your home</h3>
+          <p>Spend your coins on a sofa, a lamp or a whole new room.</p>
+        </li>
+      </ol>
     </section>
 
-    <section class="how" id="how">
-      <div class="wrap">
-        <h2>Three taps from messy to cozy</h2>
-        <p class="sub">Pick a step to see it in the app.</p>
-        <div class="steps">
-          <input class="sr" type="radio" name="step" id="s1" checked aria-label="Step 1: pick a tiny chore">
-          <input class="sr" type="radio" name="step" id="s2" aria-label="Step 2: do it and snap a photo">
-          <input class="sr" type="radio" name="step" id="s3" aria-label="Step 3: spend coins on your home">
-          <div class="tabs">
-            <label class="tab t1" for="s1"><span class="n">1</span><span><b>Pick a tiny chore</b><span class="d">Tell Rocco which chores you keep putting off. You get a small daily plan with only the chores you really have.</span></span></label>
-            <label class="tab t2" for="s2"><span class="n">2</span><span><b>Do it, then snap a photo</b><span class="d">Make the bed, load the dishwasher, clear the chair. Take a quick photo and Rocco checks it before the coins land.</span></span></label>
-            <label class="tab t3" for="s3"><span class="n">3</span><span><b>Spend coins on your home</b><span class="d">Shop for beds, sofas, lamps and plants, drag them onto the grid and watch your room get cozier. Something is always waiting there tomorrow.</span></span></label>
-          </div>
-          <div class="stage">
-            <img class="p1" src="img/shot-2.webp" alt="The Quests screen: a small daily cleaning plan with chores like make your bed and dust one shelf" width="560" height="1217">
-            <img class="p2" src="img/shot-4.webp" alt="A before and after photo of a messy desk, checked by Rocco, worth 35 coins" width="560" height="1217">
-            <img class="p3" src="img/shot-3.webp" alt="Placing a new piece of furniture in an isometric room, with today's shop window below" width="560" height="1217">
-          </div>
+    <section class="fill">
+      <div class="pin">
+        <div class="w">
+          <h2>It starts with an empty room.</h2>
+          <p>Every bed you make and every dish you wash adds to it. Coins are never sold, so each piece is one you earned.</p>
         </div>
-        <div class="cta center">
-          <a class="btn" href="https://apps.apple.com/app/id6820277478">Get Rocco on the App Store</a>
+        <div class="room">
+        <img class="early" src="img/v3/room-0.webp" srcset="img/v3/room-0-900.webp 900w, img/v3/room-0.webp 1600w" sizes="(max-width: 860px) 124vw, 900px" alt="" width="1600" height="1312" loading="lazy">
+        <img class="early" src="img/v3/room-1.webp" srcset="img/v3/room-1-900.webp 900w, img/v3/room-1.webp 1600w" sizes="(max-width: 860px) 124vw, 900px" alt="" width="1600" height="1312" loading="lazy">
+        <img class="early" src="img/v3/room-2.webp" srcset="img/v3/room-2-900.webp 900w, img/v3/room-2.webp 1600w" sizes="(max-width: 860px) 124vw, 900px" alt="" width="1600" height="1312" loading="lazy">
+        <img class="early" src="img/v3/room-3.webp" srcset="img/v3/room-3-900.webp 900w, img/v3/room-3.webp 1600w" sizes="(max-width: 860px) 124vw, 900px" alt="" width="1600" height="1312" loading="lazy">
+        <img src="img/v3/room-4.webp" srcset="img/v3/room-4-900.webp 900w, img/v3/room-4.webp 1600w" sizes="(max-width: 860px) 124vw, 900px" alt="A bedroom in Rocco, furnished piece by piece with a bed, an armchair, lamps and plants" width="1600" height="1312" loading="lazy">
         </div>
       </div>
     </section>
 
-    <section class="peek" aria-labelledby="peek-title">
-      <div class="wrap">
-        <h2 id="peek-title">Take a peek inside</h2>
-        <p class="sub">Swipe to explore.</p>
-      </div>
-      <ul class="gal" tabindex="0" aria-label="App screenshots, scroll sideways">
-        <li><img src="img/shot-1.webp" alt="Real chores, cozy rewards: a made bed earns coins for your room" width="560" height="1217" loading="lazy"></li>
-        <li><img src="img/shot-2.webp" alt="A tiny cleaning plan, every day" width="560" height="1217" loading="lazy"></li>
-        <li><img src="img/shot-3.webp" alt="Spend coins on cozy decor" width="560" height="1217" loading="lazy"></li>
-        <li><img src="img/shot-4.webp" alt="Snap before, snap after" width="560" height="1217" loading="lazy"></li>
-        <li><img src="img/shot-5.webp" alt="Stuck on a stain? Ask Rocco" width="560" height="1217" loading="lazy"></li>
-        <li><img src="img/shot-6.webp" alt="Rocco keeps time for tougher chores" width="560" height="1217" loading="lazy"></li>
-        <li><img src="img/shot-7.webp" alt="Make yourself at home: create your own character" width="560" height="1217" loading="lazy"></li>
-      </ul>
+    <section class="duo w">
+      <article>
+        <h2>Share it with the people you live with.</h2>
+        <p>Up to 6 people, one home. See who did what and say thanks with a heart.</p>
+        <div class="phone"><img src="img/v3/app-household.webp" alt="The Household screen in Rocco: who took out the trash, did the dishes and made the bed" width="840" height="1825" loading="lazy"></div>
+      </article>
+      <article class="drop">
+        <div class="phone"><img src="img/v3/app-ask.webp" alt="Ask Rocco explains how to get a coffee stain out of a rug" width="840" height="1825" loading="lazy"></div>
+        <h2>Ask Rocco about any mess.</h2>
+        <p>Type a question or send a photo and get a few clear steps.</p>
+      </article>
     </section>
 
-    <section class="why">
-      <div class="wrap">
-        <h2>Made for real life</h2>
-        <div class="cards">
-          <article class="card">
-            <img src="img/rocco-duster.webp" alt="" width="190" height="183" loading="lazy">
-            <h3>No guilt, just a little dust</h3>
-            <p>Miss a few days and your room just gets a little dusty. Nothing is lost. Do one quick quest and Rocco sweeps it away.</p>
-          </article>
-          <article class="card">
-            <img src="img/rocco-idea.webp" alt="" width="190" height="209" loading="lazy">
-            <h3>Stuck on a stain? Ask Rocco</h3>
-            <p>Coffee on the rug? Get simple step-by-step tips, with a photo if you like. Answers are AI-generated, so test on a hidden spot first.</p>
-          </article>
-          <article class="card">
-            <img src="img/rocco-shopping.webp" alt="" width="190" height="180" loading="lazy">
-            <h3>Coins are earned, never sold</h3>
-            <p>No coin packs and no ads. Your home only grows with real chores, so every piece in it means something.</p>
-          </article>
-          <article class="card">
-            <img src="img/rocco-wave.webp" alt="" width="190" height="187" loading="lazy">
-            <h3>Better together</h3>
-            <p>Share one home with up to 6 people on the Home plan, and visit friends' homes on your street.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="faq" id="faq">
-      <div class="wrap narrow">
-        <h2>Good to know</h2>
-        <details>
-          <summary>Do I need a subscription?</summary>
-          <p>Yes. Rocco requires a subscription. New subscribers start with a 7-day free trial, and you can cancel anytime in your Apple Account settings. Cancel before the trial ends and you pay nothing.</p>
-          <p><a href="pricing.html">See plans and prices</a></p>
-        </details>
-        <details>
-          <summary>What happens to my chore photos?</summary>
-          <p>You take the photo inside the app. An AI service (Google Gemini) checks it, and Rocco never stores your photos. The app asks for your permission before the first photo is checked. Details are in the <a href="privacy.html">Privacy Policy</a>.</p>
-        </details>
-        <details>
-          <summary>Can the people I live with join in?</summary>
-          <p>Yes. With the Home plan, up to 6 people can live in one shared home. Everyone does their own chores and earns their own coins. See <a href="chore-app-for-couples.html">chore apps for couples</a> and <a href="chore-app-for-roommates.html">for roommates</a>.</p>
-        </details>
-        <details>
-          <summary>Is Rocco only for iPhone?</summary>
-          <p>Yes, Rocco is for iPhone for now. See <a href="cleaning-schedule-app-iphone.html">Rocco as a cleaning schedule app for iPhone</a>.</p>
-        </details>
-        <details>
-          <summary>Will Rocco judge my mess?</summary>
-          <p>Never. Quests are tiny, steps are short, and you get at most one gentle reminder a day at a time you choose.</p>
-        </details>
-        <p class="more"><a href="faq.html">More questions answered</a></p>
-      </div>
-    </section>
-
-    <section class="final">
-      <div class="wrap">
-        <img src="img/rocco-celebrate.webp" alt="" width="220" height="239" loading="lazy">
-        <div>
-          <h2>Your cozy home starts with one tiny chore</h2>
-          <a class="badge" href="https://apps.apple.com/app/id6820277478"><img src="app-store-badge.svg" alt="Download Rocco on the App Store" width="162" height="54" loading="lazy"></a>
-        </div>
+    <section class="night">
+      <div class="w">
+        <h2>Start with the bed.</h2>
+        <p>Free for 7 days. Rocco is a subscription, and the App Store has the details for your country.</p>
+        <a class="store" href="https://apps.apple.com/app/id6820277478"><img src="app-store-badge.svg" alt="Download Rocco on the App Store" width="162" height="54"></a>
+        <div class="room"><img src="img/v3/night.webp" srcset="img/v3/night-900.webp 900w, img/v3/night.webp 1500w" sizes="(max-width: 860px) 130vw, 980px" alt="The same bedroom at night, lit by two lamps" width="1500" height="1230" loading="lazy"></div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap">
-      <nav class="foot-links" aria-label="Footer">
-        <a href="./">Home</a> · <a href="how-it-works.html">How it works</a> · <a href="pricing.html">Pricing</a> ·
-        <a href="faq.html">FAQ</a> · <a href="guides/">Guides</a> · <a href="compare/">Compare</a> · <a href="quiz.html">Home quiz</a> · <a href="winter.html">Winter Calendar</a> · <a href="about.html">About</a> ·
-        <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> ·
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a>
-      </nav>
-      <p>Rocco is made by Kerem Kaya, Istanbul, Türkiye.</p>
+  <footer class="foot">
+    <div class="in">
+      <div class="who">
+        <a class="brand" href="./"><img src="img/v3/icon.webp" alt="" width="32" height="32">Rocco</a>
+        <p>Made by Kerem Kaya in Istanbul.</p>
+      </div>
+      <ul>
+        <li><a href="how-it-works.html">How it works</a></li>
+        <li><a href="pricing.html">Free trial</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="winter.html">Winter Calendar</a></li>
+      </ul>
+      <ul>
+        <li><a href="guides/">Guides</a></li>
+        <li><a href="compare/">Compare</a></li>
+        <li><a href="quiz.html">Home quiz</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <ul>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a></li>
+      </ul>
     </div>
   </footer>
+  <script src="home.js" defer></script>
   <script src="analytics.js" defer></script>
 </body>
 </html>

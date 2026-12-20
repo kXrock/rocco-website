@@ -24,7 +24,7 @@ window.QUIZ_DATA = {
       bridgeSmall: "7-day free trial, then a paid plan. Details on the App Store page.",
       qrText: "On a computer? Scan with your iPhone camera.", qrAlt: "QR code that opens Rocco on the App Store",
       note: "A light check-in about your routine. No account, no cookies. We count only your score, your result and two group answers (who you live with, what would help), never single answers.",
-      saved: "Card saved", cardLabel: "MY HOME", cardAsk: "How's yours?", shareText: "My home: {tier}. How's yours?"
+      saved: "Card saved", cardLabel: "My home", cardAsk: "How's yours?", shareText: "My home: {tier}. How's yours?"
     },
     questions: [
       { type: "score", q: "How does a normal day end at your place?",
@@ -73,7 +73,7 @@ window.QUIZ_DATA = {
       bridgeSmall: "7 gün ücretsiz deneme, sonra ücretli plan. Ayrıntılar App Store sayfasında.",
       qrText: "Bilgisayarda mısın? iPhone kameranla tara.", qrAlt: "Rocco'yu App Store'da açan QR kod",
       note: "Rutinine hafif bir bakış. Hesap yok, çerez yok. Yalnızca puanın, sonucun ve iki grup cevabın (kiminle yaşadığın, neyin işine yarayacağı) sayılır, tek tek cevapların asla.",
-      saved: "Kart kaydedildi", cardLabel: "EVİM", cardAsk: "Seninki nasıl?", shareText: "Evim: {tier}. Seninki nasıl?"
+      saved: "Kart kaydedildi", cardLabel: "Evim", cardAsk: "Seninki nasıl?", shareText: "Evim: {tier}. Seninki nasıl?"
     },
     questions: [
       { type: "score", q: "Normal bir gün evinde nasıl biter?",

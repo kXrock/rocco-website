@@ -1,119 +1,156 @@
-/* Rocco public pages (privacy, support, home). Same palette as the store art. */
+/* Rocco sitesi: bütün sayfaların ortak tek stili. Ana sayfanın ekleri home.css'te. */
+@font-face { font-family: "Instrument Sans"; src: url("fonts/instrument-sans-400.woff") format("woff"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("fonts/instrument-sans-700.woff") format("woff"); font-weight: 700; font-display: swap; }
+
 :root {
-  --cream: #fff8e7;
-  --butter: #ffe9a6;
-  --sun: #ffc23d;
-  --ink: #1a1c3b;
-  --ink-muted: #5e6285;
-  --primary: #5050e6;
-  --card: #ffffff;
-  --line: #f1e3bd;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --cream: #17182f;
-    --butter: #2a2b4d;
-    --ink: #f4f1e8;
-    --ink-muted: #b6b8d3;
-    --primary: #a3a3ff;
-    --card: #20213f;
-    --line: #34355c;
-  }
+  --paper: #fff;
+  --mist: #f3f4fa;
+  --ink: #15162e;
+  --soft: #5a5d78;
+  --line: #e4e6f0;
+  --link: #4345d6;
+  --night: #0f1024;
+  --sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
 }
 * { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--ink);
-  font: 17px/1.6 "Nunito", system-ui, -apple-system, sans-serif;
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 18px/1.62 var(--sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img, svg { max-width: 100%; }
+img { height: auto; display: block; }
+a { color: var(--link); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { font-weight: 700; line-height: 1.12; letter-spacing: -.028em; text-wrap: balance; margin: 0; }
+p { text-wrap: pretty; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 10px; z-index: 20; }
+.skip:focus { left: 16px; }
+[hidden] { display: none !important; }
+
+/* Üst çubuk */
+.top { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, .93); -webkit-backdrop-filter: saturate(180%) blur(18px); backdrop-filter: saturate(180%) blur(18px); }
+.bar { max-width: 1160px; margin: 0 auto; padding: 0 24px; height: 68px; display: flex; align-items: center; gap: 32px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 700; letter-spacing: -.045em; color: var(--ink); text-decoration: none; }
+.brand img { width: 32px; height: 32px; border-radius: 22.5%; box-shadow: 0 0 0 1px rgba(21, 22, 46, .08); }
+.top nav a, .top .btn { white-space: nowrap; }
+.top nav { display: flex; gap: 28px; margin-left: auto; }
+.top nav a { color: var(--ink); text-decoration: none; font-size: 16px; padding: 8px 0; }
+.top nav a:hover { text-decoration: underline; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 20px; border: 0; border-radius: 12px; background: var(--ink); color: #fff; font: 700 16px/1 var(--sans); text-decoration: none; cursor: pointer; }
+.btn:hover { background: #2b2d52; }
+.top .btn { min-height: 40px; padding: 0 16px; font-size: 15px; }
+.store { display: inline-block; border-radius: 9px; }
+
+/* Yazı sayfaları */
+.page { max-width: 736px; margin: 0 auto; padding: 56px 24px 112px; }
+.crumbs { font-size: 15px; color: var(--soft); margin-bottom: 20px; }
+.crumbs a { color: var(--soft); text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.page h1 { font-size: clamp(36px, 6vw, 54px); line-height: 1.05; letter-spacing: -.038em; }
+.page h2 { font-size: 29px; margin: 64px 0 14px; }
+.page h3 { font-size: 20px; letter-spacing: -.018em; margin: 34px 0 8px; }
+.page p, .page ul, .page ol { margin: 0 0 18px; }
+.page ul, .page ol { padding-left: 22px; }
+.page li { margin-bottom: 9px; }
+.page li::marker { color: #9a9db5; }
+.meta, .byline { font-size: 15px; color: var(--soft); }
+.page h1 + .meta, .page h1 + .byline { margin-top: 18px; }
+.byline + .meta { margin-top: -14px; }
+.byline a { color: inherit; }
+.answer { font-size: 21px; line-height: 1.55; }
+.page h1 + .answer { margin-top: 24px; }
+.meta + .answer { margin-top: 28px; }
+.small, .note { font-size: 16px; color: var(--soft); }
+.card { margin: 32px 0; padding: 26px 28px; background: var(--mist); border-radius: 18px; }
+.card h2, .card h3 { font-size: 20px; letter-spacing: -.018em; margin: 0 0 12px; }
+.card > :last-child, .card ul:last-child, .card li:last-child { margin-bottom: 0; }
+.toc { margin: 36px 0 0; padding: 22px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: 17px; }
+.toc b { display: block; margin-bottom: 8px; }
+.toc ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 32px; }
+.toc li { break-inside: avoid; margin-bottom: 6px; }
+.toc a { color: var(--ink); text-decoration: none; }
+.toc a:hover { text-decoration: underline; }
+
+/* Tablolar */
+.table-wrap { overflow-x: auto; margin: 28px 0; -webkit-overflow-scrolling: touch; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; line-height: 1.5; }
+caption { text-align: left; color: var(--soft); font-size: 15px; padding-bottom: 12px; }
+.table-wrap caption { position: sticky; left: 0; width: calc(100vw - 40px); max-width: 690px; }
+th, td { text-align: left; vertical-align: top; padding: 13px 18px 13px 0; border-bottom: 1px solid var(--line); min-width: 118px; }
+thead th { border-bottom: 1.5px solid var(--ink); }
+th { font-weight: 700; }
+
+/* Uygulamadan bir kare: düz, dik, süssüz */
+.phone { width: 100%; max-width: 300px; margin: 0 auto; padding: 2.7%; background: #0b0b14; border-radius: 15.2% / 7.1%; box-shadow: 0 0 0 1px #2c2d3d; }
+.phone img { width: 100%; border-radius: 13.2% / 6.1%; }
+.shots { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; padding: 0 !important; margin: 40px 0 !important; }
+.shots li { margin: 0; }
+.shots .cap { display: block; margin-top: 14px; text-align: center; font-size: 15px; color: var(--soft); }
+.page .phone { max-width: 100%; }
+
+/* Rehber ve karşılaştırma parçaları */
+.checklist { list-style: none; padding-left: 0 !important; }
+.checklist li { position: relative; padding-left: 32px; }
+.checklist li::before { content: ""; position: absolute; left: 0; top: .32em; width: 17px; height: 17px; border: 1.5px solid #9a9db5; border-radius: 5px; }
+td.num, th.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
+tfoot td { font-weight: 700; }
+figure { margin: 40px 0; }
+figure .phone { max-width: 260px; margin: 0 auto; }
+figcaption { margin-top: 16px; text-align: center; font-size: 15px; color: var(--soft); }
+.script { margin: 0 0 18px; padding: 18px 22px; background: var(--mist); border-radius: 14px; }
+.steps-list b { display: block; }
+.steps-list li { margin-bottom: 16px !important; }
+.sources { font-size: 16px; }
+.scene { width: 100%; margin: 40px 0 8px; }
+.mid-cta { display: flex; align-items: center; gap: 28px; margin: 48px 0; padding: 26px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.mid-cta p { margin: 0; font-size: 17px; }
+.mid-cta .store { flex: none; }
+.guide-list { list-style: none; padding: 0 !important; margin-top: 44px !important; border-top: 1px solid var(--line); }
+.guide-list li { margin: 0; padding: 26px 0; border-bottom: 1px solid var(--line); }
+.page .guide-list h2 { font-size: 23px; margin: 0 0 6px; }
+.guide-list a { color: var(--ink); text-decoration: none; }
+.guide-list a:hover { text-decoration: underline; }
+.guide-list p { margin: 0; color: var(--soft); font-size: 17px; }
+.choose { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
+.facts-list { list-style: none; padding-left: 0 !important; }
+.compare-table.wide table { min-width: 860px; }
+@media (min-width: 1040px) { .compare-table.wide { width: 960px; margin-left: calc((100% - 960px) / 2); } }
+
+/* Sayfa sonundaki indirme satırı */
+.get { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 72px 0 0; padding: 28px 32px; border-radius: 18px; background: var(--night); color: #fff; }
+.get h3 { font-size: 23px; margin: 0 0 4px; }
+.get p { margin: 0; color: #b9bbd6; font-size: 16px; }
+.get .store { flex: none; outline-color: #fff; }
+
+/* Alt bilgi */
+.foot { border-top: 1px solid var(--line); padding: 56px 0 64px; font-size: 16px; }
+.foot .in { max-width: 1160px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 32px; }
+.foot ul { list-style: none; margin: 0; padding: 0; }
+.foot li { margin-bottom: 10px; }
+.foot a { color: var(--soft); text-decoration: none; }
+.foot a:hover { color: var(--ink); text-decoration: underline; }
+.foot .brand { color: var(--ink); }
+.foot p { margin: 10px 0 0; color: var(--soft); max-width: 24ch; }
+
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+  .bar { height: 60px; gap: 16px; padding: 0 20px; }
+  .top nav { gap: 18px; }
+  .top nav a { font-size: 15px; }
+  .top nav a.wide { display: none; }
+  .bar .brand { font-size: 22px; gap: 8px; }
+  .bar .brand img { width: 28px; height: 28px; }
+  .top .btn { padding-inline: 14px; }
+  .page { padding: 36px 20px 80px; }
+  .page h2 { font-size: 25px; margin-top: 52px; }
+  .answer { font-size: 19px; }
+  .card { padding: 22px; }
+  .toc ul { columns: 1; }
+  .shots { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -20px !important; padding: 4px 20px 10px !important; }
+  .shots li { flex: 0 0 62%; scroll-snap-align: center; }
+  .choose { grid-template-columns: 1fr; }
+  .mid-cta { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .get { flex-direction: column; align-items: flex-start; padding: 26px 24px; }
+  .foot .in { grid-template-columns: 1fr 1fr; padding: 0 20px; row-gap: 36px; }
+  .foot .who { grid-column: 1 / -1; }
 }
-.wrap { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
-header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
-header img { width: 56px; height: 56px; border-radius: 13px; }
-header a { color: inherit; text-decoration: none; }
-.brand { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1; }
-.brand small { display: block; font-size: 15px; font-weight: 600; color: var(--primary); }
-nav { margin-left: auto; display: flex; gap: 16px; font-weight: 700; font-size: 15px; }
-nav a { color: var(--primary); text-decoration: none; }
-h1, h2, h3 { font-family: "Fredoka", system-ui, sans-serif; line-height: 1.2; }
-h1 { font-size: 34px; margin: 0 0 6px; }
-h2 { font-size: 23px; margin: 36px 0 8px; }
-h3 { font-size: 18px; margin: 22px 0 4px; }
-.meta { color: var(--ink-muted); font-size: 15px; margin-bottom: 24px; }
-.card { background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 20px 22px; margin: 18px 0; }
-a { color: var(--primary); }
-ul { padding-left: 22px; }
-li { margin: 4px 0; }
-table { width: 100%; border-collapse: collapse; font-size: 15px; }
-th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
-th { font-weight: 800; }
-.hero { text-align: center; padding: 24px 0 8px; }
-.hero img { width: 128px; height: 128px; border-radius: 29px; box-shadow: 0 10px 24px rgba(26, 28, 59, 0.18); }
-.hero h1 { font-size: 40px; margin-top: 18px; }
-.hero p { font-size: 19px; color: var(--ink-muted); margin: 0 auto; max-width: 520px; }
-.hero .store { display: inline-block; margin-top: 24px; }
-.hero .store img { width: auto; height: 54px; border-radius: 0; box-shadow: none; }
-.accent { color: var(--primary); }
-footer { margin-top: 48px; color: var(--ink-muted); font-size: 14px; text-align: center; }
-@media (max-width: 520px) {
-  header { flex-wrap: wrap; }
-  nav { margin-left: 0; width: 100%; }
-  h1 { font-size: 29px; }
-}
-.card h3:first-child { margin-top: 0; }
-
-/* Shared classes for the document-style pages (how it works, pricing, FAQ, about, guides). */
-.crumbs { margin: -12px 0 18px; font-size: 14px; color: var(--ink-muted); }
-.crumbs a { color: var(--ink-muted); text-decoration: underline; text-underline-offset: 2px; }
-.crumbs span { color: var(--ink); font-weight: 700; }
-.answer { font-size: 19px; line-height: 1.55; margin: 0 0 24px; }
-.get { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 40px; }
-.get h3 { margin: 0 0 4px; }
-.get p { margin: 0; color: var(--ink-muted); }
-.get .store { flex: none; line-height: 0; }
-.get .store img { width: auto; height: 54px; border-radius: 0; box-shadow: none; }
-.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 16px 0; }
-.table-wrap table { min-width: 520px; }
-.table-wrap.fit table { min-width: 0; }
-caption { caption-side: top; text-align: left; font-size: 14px; color: var(--ink-muted); padding: 0 6px 6px; }
-.tldr { background: var(--butter); border-color: var(--line); }
-.tldr h2, .tldr h3 { margin-top: 0; }
-.tldr ul { margin: 6px 0 0; }
-.toc { font-size: 15px; padding: 14px 18px; border-left: 4px solid var(--line); margin: 0 0 24px; }
-.toc b { display: block; margin-bottom: 4px; }
-.toc ul, .toc ol { margin: 0; padding-left: 20px; }
-.toc li { margin: 2px 0; }
-
-/* Plan cards on the pricing page. */
-.plans { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 18px 0; }
-.plans .card { margin: 0; }
-.plans h3 { margin: 0 0 2px; }
-.plans .price { font-family: "Fredoka", system-ui, sans-serif; font-size: 26px; font-weight: 700; margin: 6px 0 0; }
-.plans .price small { font-family: "Nunito", system-ui, sans-serif; font-size: 15px; font-weight: 700; color: var(--ink-muted); }
-.plans p { margin: 4px 0; }
-
-/* Numbered steps (how it works). */
-.steps-list { list-style: none; counter-reset: step; padding: 0; margin: 18px 0; }
-.steps-list > li { counter-increment: step; position: relative; padding: 0 0 0 52px; margin: 0 0 18px; }
-.steps-list > li::before {
-  content: counter(step); position: absolute; left: 0; top: 0;
-  width: 36px; height: 36px; border-radius: 50%; background: var(--primary); color: var(--card);
-  font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; font-size: 18px;
-  display: flex; align-items: center; justify-content: center;
-}
-.steps-list b { display: block; font-size: 18px; }
-
-/* A small row of app screenshots, scrolls sideways on phones. */
-.shots { display: flex; gap: 14px; list-style: none; padding: 4px 0 12px; margin: 18px 0; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
-.shots li { flex: 0 0 calc(25% - 11px); min-width: 150px; margin: 0; scroll-snap-align: start; }
-.shots img { display: block; width: 100%; height: auto; border-radius: 18px; border: 2px solid var(--line); }
-.shots figcaption, .shots .cap { font-size: 14px; color: var(--ink-muted); margin-top: 6px; line-height: 1.4; }
-
-/* FAQ groups and facts table. */
-.facts th { width: 38%; }
-@media (max-width: 520px) {
-  .answer { font-size: 18px; }
-  .get { flex-direction: column; align-items: flex-start; }
-  .plans { grid-template-columns: 1fr; }
-  .shots li { flex-basis: 46%; }
-}
+@media (max-width: 350px) { .top nav { display: none; } .top .btn { margin-left: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

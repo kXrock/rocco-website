@@ -197,51 +197,34 @@
 
   /* ---------- share card (no answers, no personal data) ---------- */
   function drawCard(r, fmt) {
-    var W = 1080, H = fmt === 'story' ? 1920 : 1350, c = document.createElement('canvas');
+    var W = 1080, story = fmt === 'story', H = story ? 1920 : 1350, c = document.createElement('canvas');
     c.width = W; c.height = H;
-    var g = c.getContext('2d'), off = fmt === 'story' ? 300 : 190;
-    var bg = g.createLinearGradient(0, 0, 0, H);
-    bg.addColorStop(0, '#e3eef8'); bg.addColorStop(0.55, '#fff8e7'); bg.addColorStop(1, '#ffe9a6');
-    g.fillStyle = bg; g.fillRect(0, 0, W, H);
-    g.strokeStyle = '#8a8fb0'; g.lineWidth = 3; g.beginPath(); g.moveTo(0, 60);
-    for (var x = 0; x <= W; x += 120) g.quadraticCurveTo(x + 60, 112, x + 120, 60);
-    g.stroke();
-    var cols = ['#ffc23d', '#f08a6b', '#8fc9a8'];
-    for (var k = 0, bx = 60; bx < W; k++, bx += 120) { g.fillStyle = cols[k % 3]; g.beginPath(); g.ellipse(bx, 96, 11, 16, 0, 0, 7); g.fill(); }
+    var g = c.getContext('2d'), y = story ? 330 : 130, F = 'px "Instrument Sans", system-ui, sans-serif';
+    g.fillStyle = '#0f1024'; g.fillRect(0, 0, W, H);
     g.textAlign = 'center'; g.textBaseline = 'alphabetic';
-    var y0 = off + 60;
-    g.fillStyle = '#5e6285'; g.font = '800 38px Nunito, system-ui, sans-serif';
-    g.fillText(UI.cardLabel, W / 2, y0);
-    var cx = W / 2, cy = y0 + 300, R = 200;
-    g.lineWidth = 38; g.lineCap = 'round';
-    g.strokeStyle = '#f1e3bd'; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.stroke();
-    g.strokeStyle = '#2f6b4f'; g.beginPath(); g.arc(cx, cy, R, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * r.s / 100); g.stroke();
-    g.fillStyle = '#1a1c3b'; g.textBaseline = 'middle'; g.font = '700 150px Fredoka, system-ui, sans-serif';
-    g.fillText(String(r.s), cx, cy - 8);
-    g.textBaseline = 'alphabetic'; g.fillStyle = '#5e6285'; g.font = '800 40px Nunito, system-ui, sans-serif';
-    g.fillText('/100', cx, cy + 82);
-    g.fillStyle = '#1a1c3b'; g.font = '700 ' + (r.t.title.length > 16 ? 70 : 84) + 'px Fredoka, system-ui, sans-serif';
-    g.fillText(r.t.title, W / 2, cy + R + 150);
-    g.fillStyle = '#5e6285'; g.font = '800 46px Nunito, system-ui, sans-serif';
-    g.fillText(UI.cardAsk, W / 2, cy + R + 235);
-    g.fillStyle = '#5050e6'; g.font = '800 42px Nunito, system-ui, sans-serif';
-    g.fillText(ALL.shareHost, W / 2, cy + R + 320);
+    function line(text, size, weight, color, top) { g.fillStyle = color; g.font = weight + ' ' + size + F; g.fillText(text, W / 2, y + top); }
+    line(UI.cardLabel, 40, 400, '#b9bbd6', 0);
+    line(String(r.s), 260, 700, '#ffffff', 250);
+    line('/100', 44, 400, '#b9bbd6', 315);
+    line(r.t.title, r.t.title.length > 16 ? 66 : 80, 700, '#ffffff', 440);
+    line(UI.cardAsk, 42, 400, '#b9bbd6', 512);
+    line(ALL.shareHost, 40, 700, '#ffffff', 578);
     return new Promise(function (resolve) {
       var img = new Image();
       img.onload = function () {
-        var w = fmt === 'story' ? 380 : 225;
-        g.drawImage(img, W - w - 50, H - (fmt === 'story' ? 330 : 40) - w * img.height / img.width, w, w * img.height / img.width);
+        var w = story ? 1060 : 820, h = w * img.height / img.width;
+        g.drawImage(img, (W - w) / 2, H - h + (story ? -60 : 40), w, h);
         resolve(c);
       };
       img.onerror = function () { resolve(c); };
-      img.src = BASE + 'img/rocco-wave.webp';
+      img.src = BASE + 'img/v3/night-900.webp';
     });
   }
   function share(r, saveOnly) {
     var fmt = format;
     track('quiz_share_clicked', { method: saveOnly ? 'save' : 'share', format: fmt, tier: r.t.key, score: r.s });
     var url = shareLink(), text = fill(UI.shareText, { tier: r.t.title });
-    var fonts = document.fonts && document.fonts.load ? Promise.all([document.fonts.load('700 100px Fredoka'), document.fonts.load('800 30px Nunito')]).catch(function () {}) : Promise.resolve();
+    var fonts = document.fonts && document.fonts.load ? Promise.all([document.fonts.load('700 100px "Instrument Sans"'), document.fonts.load('400 30px "Instrument Sans"')]).catch(function () {}) : Promise.resolve();
     fonts.then(function () { return drawCard(r, fmt); }).then(function (canvas) {
       canvas.toBlob(function (blob) {
         var file = blob && new File([blob], 'rocco-home-score-' + fmt + '.png', { type: 'image/png' });

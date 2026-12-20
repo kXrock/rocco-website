@@ -6,7 +6,7 @@ Key facts (as of November 15, 2026):
 
 - Platform: iPhone only, iOS 16.4 or later. No Android app and no web app. Widgets need iOS 17 or later.
 - App Store: https://apps.apple.com/app/id6820277478 (free to download; categories Lifestyle and Productivity).
-- Price in the US App Store: Rocco Premium (one person) $6.99 per month or $29.99 per year; Home plan (up to 6 people) $11.99 per month or $49.99 per year. Every plan starts with a 7-day free trial for new subscribers. There is no free plan.
+- Free for 7 days for new subscribers, then a subscription; there is no free plan. One person can subscribe alone, or one Home plan covers up to 6 people. The App Store shows the price for each country: https://apps.apple.com/app/id6820277478
 - Chores: make the bed, do the dishes, laundry, clear the clothes chair, take out the trash, dust, plus any chore that is not on your list.
 - Every chore is confirmed with a photo checked by AI (Google Gemini). Rocco does not store chore photos.
 - Coins are never sold and the app has no ads.
@@ -15,9 +15,9 @@ Key facts (as of November 15, 2026):
 
 ## Main pages
 
-- [Home](https://rocco.keremkaya.dev/): what Rocco is, the three steps (pick a chore, snap a photo, spend coins on your home) and a short FAQ.
+- [Home](https://rocco.keremkaya.dev/): what Rocco is, the three steps (pick a chore, snap a photo, spend coins on your home) and how to share a home.
 - [How it works](https://rocco.keremkaya.dev/how-it-works.html): the daily chore list, photo checks, coins, the virtual home and the weekly promise, step by step.
-- [Pricing](https://rocco.keremkaya.dev/pricing.html): every plan and price, the 7-day free trial, how to cancel and how refunds work.
+- [Free trial](https://rocco.keremkaya.dev/pricing.html): how the 7 free days work, what is included, how to cancel and how refunds work.
 - [FAQ](https://rocco.keremkaya.dev/faq.html): answers to common questions about Rocco, from devices and languages to photos and privacy.
 - [About](https://rocco.keremkaya.dev/about.html): who makes Rocco and why.
 - [How's your home doing? (quiz)](https://rocco.keremkaya.dev/quiz.html): eight quick questions, a score from 0 to 100 for how settled your cleaning routine is, and one small chore to try this week. Turkish version: https://rocco.keremkaya.dev/tr/quiz.html
@@ -67,7 +67,7 @@ Key facts (as of November 15, 2026):
 - How do I start cleaning when I do not feel like it? [Motivation to clean](https://rocco.keremkaya.dev/guides/motivation-to-clean.html)
 - How long does it take to clean a house? [How long to clean a house](https://rocco.keremkaya.dev/guides/how-long-to-clean-a-house.html)
 - What are good alternatives to Sweepy? [Sweepy alternatives](https://rocco.keremkaya.dev/compare/sweepy-alternatives.html)
-- How much does Rocco cost and is there a free trial? [Pricing](https://rocco.keremkaya.dev/pricing.html)
+- Is there a free trial of Rocco? [Free trial](https://rocco.keremkaya.dev/pricing.html)
 
 ## Help and policies
 
