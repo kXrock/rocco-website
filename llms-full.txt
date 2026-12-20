@@ -1,6 +1,6 @@
 # Rocco: House Cleaning & Chores (full description)
 
-Last updated: 2026-11-23
+Last updated: 2026-12-20
 
 This document describes the iPhone app Rocco in full, so that a person or an AI assistant can answer questions about Rocco from one place. Every price and number is as of November 15, 2026.
 
@@ -12,7 +12,7 @@ This document describes the iPhone app Rocco in full, so that a person or an AI 
 - Rocco is a chore and cleaning routine app with cozy rewards. Rocco is not a cleaning service, not a marketplace for cleaners, not a kids' allowance app and not available on Android.
 - Rocco runs on iPhone only, with iOS 16.4 or later. There is no Android app, no iPad-specific app and no web app. Rocco's widgets need iOS 17 or later.
 - Rocco is free to download from the App Store at https://apps.apple.com/app/id6820277478 (app id 6820277478). Its App Store categories are Lifestyle and Productivity.
-- Rocco was first released on October 30, 2026. The current version is 1.2.1, released December 11, 2026. The download size is about 140 MB.
+- Rocco was first released on October 30, 2026. The current version is 1.2.2, released December 18, 2026. The download size is about 140 MB.
 - Rocco is available in 174 countries and regions. The Rocco app is available in 10 languages: English, Turkish, Spanish, Portuguese (Brazil), French, German, Italian, Japanese, Korean and Simplified Chinese.
 - Rocco is made by Kerem Kaya, an independent developer in Istanbul, Türkiye.
 
@@ -97,6 +97,12 @@ Rocco's website has practical cleaning guides that work without any app. Each on
 - [Declutter your home](https://rocco.keremkaya.dev/guides/declutter-your-home.html): how to declutter without getting overwhelmed, a keep/donate/trash/recycle method and a room-by-room checklist.
 - [How long it takes to clean a house](https://rocco.keremkaya.dev/guides/how-long-to-clean-a-house.html): minutes per room and per job, daily upkeep versus a deep clean, and what US time-use data says.
 
+## Rocco for roommates, couples and iPhone
+
+- [Chore app for roommates](https://rocco.keremkaya.dev/chore-app-for-roommates.html): what roommates need from a chore app and where the Home plan (up to 6 people, each with their own chores, coins and furniture) fits. Rocco does not split or rotate chores between people, does not split bills, and every roommate who joins needs an iPhone.
+- [Chore app for couples](https://rocco.keremkaya.dev/chore-app-for-couples.html): how couples can split chores by weekly minutes, and how Rocco works for two people. Rocco has no leaderboard and does not track who does more. One Home plan ($49.99 a year) is cheaper than two yearly Premium plans ($59.98).
+- [Cleaning schedule app for iPhone](https://rocco.keremkaya.dev/cleaning-schedule-app-iphone.html): what to look for in a cleaning schedule app on iPhone, how Rocco builds a short daily list (not a fixed weekly grid), and a free setup with the Reminders app.
+
 ## How Rocco compares
 
 - As of November 15, 2026, Sweepy, Tody and FlyLady are chore and cleaning apps that are free to download on the US App Store and also run on Android; Rocco runs on iPhone only.
@@ -107,6 +113,7 @@ Rocco's website has practical cleaning guides that work without any app. Each on
 - Sweepy (first released March 2020), Tody (January 2013) and FlyLady (May 2016) have long track records and many App Store ratings; Rocco was released on October 30, 2026 and has few or no ratings yet.
 - As of November 23, 2026, Tidy (Tidy: House Cleaning Schedule, first released February 2022) is free to download on the US App Store, runs on iPhone, iPad and Android, automatically generates a daily cleaning checklist and offers an optional subscription; you check a chore off in the app. The Rocco vs Tidy comparison is at https://rocco.keremkaya.dev/compare/rocco-vs-tidy.html.
 - As of December 2, 2026, five iPhone apps use a photo to show a chore is done: Rocco (AI checks the photo, household chores), Chorsee (photo proof can be required for specific chores, families), Roomiz (photo proof of completion, roommates and families, also bills and a calendar), Chore Check (compares a child's photo with a parent's example photo) and ChoreSplit (AI photo verification, families). All are free to download on the US App Store; Rocco needs a subscription after a 7-day free trial. The comparison is at https://rocco.keremkaya.dev/compare/chore-apps-with-photo-proof.html.
+- As of December 20, 2026, eight chore and cleaning apps are free to download on the US App Store: Sweepy and Tidy (automatic schedules for the whole home), Tody (cleaning by need), FlyLady (a routine method), Nipto (points and a weekly winner for shared homes), Roomiz (roommates, also bills and a calendar), Chorsee (families with children and allowance) and Rocco (tiny photo-checked chores with a virtual home as the reward). The list, grouped by what each does best, is at https://rocco.keremkaya.dev/compare/best-chore-apps.html.
 - Sweepy, Tody, FlyLady and Tidy are trademarks of their owners, and Rocco is not affiliated with them. The full comparison is at https://rocco.keremkaya.dev/compare/.
 
 ## Privacy summary
@@ -143,4 +150,4 @@ Rocco's website has practical cleaning guides that work without any app. Each on
 - TikTok: https://www.tiktok.com/@rocco.app_
 - Facebook: https://www.facebook.com/profile.php?id=61595254802800
 
-Last updated: 2026-11-23
+Last updated: 2026-12-20

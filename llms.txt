@@ -10,7 +10,7 @@ Key facts (as of November 15, 2026):
 - Chores: make the bed, do the dishes, laundry, clear the clothes chair, take out the trash, dust, plus any chore that is not on your list.
 - Every chore is confirmed with a photo checked by AI (Google Gemini). Rocco does not store chore photos.
 - Coins are never sold and the app has no ads.
-- Current version 1.2.1 (December 11, 2026), first released October 30, 2026, available in 174 countries and regions, in 10 languages.
+- Current version 1.2.2 (December 18, 2026), first released October 30, 2026, available in 174 countries and regions, in 10 languages.
 - Rocco is not a cleaning service, not a marketplace for cleaners and not a kids' allowance app.
 
 ## Main pages
@@ -46,9 +46,20 @@ Key facts (as of November 15, 2026):
 - [Sweepy alternatives](https://rocco.keremkaya.dev/compare/sweepy-alternatives.html): Tody, FlyLady and Rocco, and who each one suits.
 - [Rocco vs Tidy](https://rocco.keremkaya.dev/compare/rocco-vs-tidy.html): an automatic daily cleaning checklist compared with tiny photo-checked chores.
 - [Chore apps with photo proof: five apps compared](https://rocco.keremkaya.dev/compare/chore-apps-with-photo-proof.html): chore apps that ask for a photo before a chore counts: who checks the photo, who each app is built for, free options and platforms.
+- [Best chore apps: Sweepy, Tidy, Tody, FlyLady, Nipto, Roomiz, Chorsee and Rocco](https://rocco.keremkaya.dev/compare/best-chore-apps.html): eight chore and cleaning apps grouped by what each does best, with facts from each US App Store page.
+
+## Use cases
+
+- [Chore app for roommates](https://rocco.keremkaya.dev/chore-app-for-roommates.html): what roommates need from a chore app, a 15-minute setup for a shared home, and where Rocco's Home plan fits and does not.
+- [Chore app for couples](https://rocco.keremkaya.dev/chore-app-for-couples.html): how couples can split chores fairly, how Rocco's Home plan works for two, and when it is not the right fit.
+- [Cleaning schedule app for iPhone](https://rocco.keremkaya.dev/cleaning-schedule-app-iphone.html): what to look for in a cleaning schedule app on iPhone, how Rocco works, and a free Reminders setup.
 
 ## Questions this site answers
 
+- What is the best chore app? [Best chore apps compared](https://rocco.keremkaya.dev/compare/best-chore-apps.html)
+- What is a good chore app for roommates? [Chore app for roommates](https://rocco.keremkaya.dev/chore-app-for-roommates.html)
+- What is a good chore app for couples? [Chore app for couples](https://rocco.keremkaya.dev/chore-app-for-couples.html)
+- What is a good cleaning schedule app for iPhone? [Cleaning schedule app for iPhone](https://rocco.keremkaya.dev/cleaning-schedule-app-iphone.html)
 - Is there a chore app where a photo proves the chore is done? [Chore apps with photo proof](https://rocco.keremkaya.dev/compare/chore-apps-with-photo-proof.html)
 - How do I split chores fairly with a partner, family or roommates? [Split chores fairly](https://rocco.keremkaya.dev/guides/split-chores-fairly.html)
 - How do I make a chore chart for adults? [Chore chart](https://rocco.keremkaya.dev/guides/chore-chart.html)
