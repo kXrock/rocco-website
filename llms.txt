@@ -47,6 +47,8 @@ Key facts (as of November 15, 2026):
 - [Rocco vs Tidy](https://heyrocco.app/compare/rocco-vs-tidy.html): an automatic daily cleaning checklist compared with tiny photo-checked chores.
 - [Chore apps with photo proof: five apps compared](https://heyrocco.app/compare/chore-apps-with-photo-proof.html): chore apps that ask for a photo before a chore counts: who checks the photo, who each app is built for, free options and platforms.
 - [Best chore apps: Sweepy, Tidy, Tody, FlyLady, Nipto, Roomiz, Chorsee and Rocco](https://heyrocco.app/compare/best-chore-apps.html): eight chore and cleaning apps grouped by what each does best, with facts from each US App Store page.
+- [Finch alternatives: five apps like Finch, and who each one is for](https://heyrocco.app/compare/finch-alternatives.html): five apps like Finch: one for cleaning and chores, two for habits, two for mood and journaling.
+- [Rocco vs Finch: what is the difference?](https://heyrocco.app/compare/rocco-vs-finch.html): a self-care pet compared with a home that grows from real chores.
 
 ## Use cases
 
@@ -67,6 +69,8 @@ Key facts (as of November 15, 2026):
 - How do I start cleaning when I do not feel like it? [Motivation to clean](https://heyrocco.app/guides/motivation-to-clean.html)
 - How long does it take to clean a house? [How long to clean a house](https://heyrocco.app/guides/how-long-to-clean-a-house.html)
 - What are good alternatives to Sweepy? [Sweepy alternatives](https://heyrocco.app/compare/sweepy-alternatives.html)
+- Is there an app like Finch but for cleaning and chores? [Finch alternatives](https://heyrocco.app/compare/finch-alternatives.html)
+- How is Rocco different from Finch? [Rocco vs Finch](https://heyrocco.app/compare/rocco-vs-finch.html)
 - Is there a free trial of Rocco? [Free trial](https://heyrocco.app/pricing.html)
 
 ## Help and policies

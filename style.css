@@ -93,7 +93,7 @@ th { font-weight: 700; }
 td.num, th.num { white-space: nowrap; font-variant-numeric: tabular-nums; }
 tfoot td { font-weight: 700; }
 figure { margin: 40px 0; }
-figure .phone { max-width: 260px; margin: 0 auto; }
+.page figure .phone { max-width: 260px; margin: 0 auto; }
 figcaption { margin-top: 16px; text-align: center; font-size: 15px; color: var(--soft); }
 .script { margin: 0 0 18px; padding: 18px 22px; background: var(--mist); border-radius: 14px; }
 .steps-list b { display: block; }

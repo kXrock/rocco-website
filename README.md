@@ -19,6 +19,8 @@ Public pages for the Rocco iPhone app, served by GitHub Pages from the public re
 | Compare: Rocco vs Tody | `compare/rocco-vs-tody.html` | https://heyrocco.app/compare/rocco-vs-tody.html |
 | Compare: Rocco vs FlyLady | `compare/rocco-vs-flylady.html` | https://heyrocco.app/compare/rocco-vs-flylady.html |
 | Compare: Sweepy alternatives | `compare/sweepy-alternatives.html` | https://heyrocco.app/compare/sweepy-alternatives.html |
+| Compare: Rocco vs Finch | `compare/rocco-vs-finch.html` | https://heyrocco.app/compare/rocco-vs-finch.html |
+| Compare: Finch alternatives | `compare/finch-alternatives.html` | https://heyrocco.app/compare/finch-alternatives.html |
 | Quiz "How's your home doing?" (EN, TR) | `quiz.html`, `tr/quiz.html` (+ `quiz.css`, `quiz.js`, `quiz-data.js`; QR: `python3 tools/make_qr.py [pt]`; `pt` ve `quiz-data.js` `pt` alanı ASC'den gelince doldurulur) | https://heyrocco.app/quiz.html |
 | Privacy Policy | `privacy.html` | https://heyrocco.app/privacy.html |
 | Support | `support.html` | https://heyrocco.app/support.html |
@@ -72,6 +74,7 @@ quote the site. All pages are plain HTML that works without JavaScript.
 | `tools/faq_jsonld.py` | after editing answers in `faq.html`: `python3 site/tools/faq_jsonld.py site/faq.html` rebuilds its FAQPage data from the visible text |
 | `tools/guides_jsonld.py` | after editing a guide: `python3 site/tools/guides_jsonld.py` rebuilds the JSON-LD of the four original guides and `guides/index.html` from the visible text; run `tools/link_pages.py` right after it, so the guides index lists every guide again |
 | `tools/link_pages.py` | after adding a page under `guides/` or `compare/`: `python3 site/tools/link_pages.py` adds it to sitemap.xml, llms.txt, the guides index (cards and ItemList) and the compare list; safe to run again. Replaces the one-off `link_new_guides.py` |
+| `tools/gen_finch.py` | writes both Finch pages; edit the text there, not in the HTML, then run `link_pages.py` and `check.py`. Facts about Finch, Habit Rabbit, Habitica, Voidpet Garden and Quabble come from their US App Store and Google Play pages; update `CHECKED` when you re-check them |
 | `tools/app_facts.py` | when a new app version is live: `python3 site/tools/app_facts.py` copies the version, its date and the download size from the App Store into index.html (JSON-LD), about.html, llms.txt and llms-full.txt; `--check` only compares |
 
 Run the checks before every publish:
@@ -121,19 +124,24 @@ Old addresses, all still working:
 To move again: `bash site/tools/set-domain.sh https://new.example.com` swaps the address in every site file; then change
 `CNAME`, `quiz-data.js` (`shareHost`), `analytics.js` (hostname), `privacy.html` (two mentions without https) and the DNS.
 
-### Off-site setup (state on 2026-11-15)
+### Off-site setup (state on 2026-12-21, after the move)
 
-- [x] Google Search Console: Domain property `keremkaya.dev` (covers `rocco.` and the portfolio), verified by a TXT
-      record at the zone apex in Cloudflare (do not delete it). `https://heyrocco.app/sitemap.xml` submitted,
-      indexing of the home page requested.
-- [x] Bing Webmaster Tools: site `https://heyrocco.app/`, verified by the CNAME record
-      `69d3b8f0758dfbc2ea54e9909f0d858c.rocco` -> `verify.bing.com` in Cloudflare (do not delete it). Sitemap submitted.
-      Bing's index also feeds Copilot and several AI search tools; its "AI Performance" report shows AI citations.
-- [x] GitHub: Enforce HTTPS is on for `kXrock/rocco-website`; `keremkaya.dev` is a verified Pages domain of the
-      account (TXT record `_github-pages-challenge-kXrock` in Cloudflare, do not delete it), so no other GitHub
-      account can claim a subdomain of it.
-- [ ] App Store Connect: set the Marketing URL to `https://heyrocco.app/`.
-- [ ] Link the website from the Instagram, TikTok and Facebook profiles.
+- [x] Google Search Console: Domain property `heyrocco.app`, verified by a TXT record at the apex (do not delete it).
+      `https://heyrocco.app/sitemap.xml` submitted 12-21. The older property `keremkaya.dev` (TXT at that apex) still
+      covers the portfolio and the old address.
+- [x] GitHub: Enforce HTTPS is on for `kXrock/rocco-website`; `heyrocco.app` and `keremkaya.dev` are verified Pages
+      domains of the account (TXT records `_github-pages-challenge-kXrock` in both zones, do not delete them), so no
+      other GitHub account can claim them.
+- [x] IndexNow (Bing, Yandex and others): `publish.sh` reports the new addresses; first report 12-21, HTTP 202.
+- [x] Bing Webmaster Tools (signed in with the founder's Google account): `https://heyrocco.app/` added 12-21, verified by
+      the CNAME record `6f98b6cd8699ef94677f363c7370fd88` -> `verify.bing.com` in the heyrocco.app zone (DNS only, do not
+      delete it), sitemap submitted. The old `https://rocco.keremkaya.dev/` entry is still listed.
+- [x] PostHog: nothing to change. Events from `heyrocco.app` arrive in the same project; no dashboard or insight filters
+      on the old address.
+- [ ] App Store Connect with 1.2.3: Marketing URL `https://heyrocco.app/`, Support URL `https://heyrocco.app/support.html`,
+      Privacy Policy URL `https://heyrocco.app/privacy.html` (the old ones redirect).
+- [x] Profile links changed to `https://heyrocco.app/` on 12-21: Facebook page, YouTube channel, Indie Hackers.
+- [ ] Still an old address (redirects): AlternativeTo submission, Google Auth Platform.
 
 ## Site analytics (PostHog, cookieless; not yet published as of 11-23)
 
