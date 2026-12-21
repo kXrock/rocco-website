@@ -9,7 +9,7 @@ window.QUIZ_DATA = {
   pt: "129392602",
   ctMap: { instagram: "quiz-ig", ig: "quiz-ig", tiktok: "quiz-tt", tt: "quiz-tt", share: "quiz-share", meta: "quiz-meta", facebook: "quiz-meta", fb: "quiz-meta", youtube: "quiz-yt", yt: "quiz-yt" },
   ctDefault: "quiz-site",
-  shareHost: "rocco.keremkaya.dev/quiz",
+  shareHost: "heyrocco.app/quiz",
   en: {
     ui: {
       count: "{n} of {N}", back: "Back", label: "Your home score", outOf: "out of 100",

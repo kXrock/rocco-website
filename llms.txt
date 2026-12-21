@@ -15,68 +15,68 @@ Key facts (as of November 15, 2026):
 
 ## Main pages
 
-- [Home](https://rocco.keremkaya.dev/): what Rocco is, the three steps (pick a chore, snap a photo, spend coins on your home) and how to share a home.
-- [How it works](https://rocco.keremkaya.dev/how-it-works.html): the daily chore list, photo checks, coins, the virtual home and the weekly promise, step by step.
-- [Free trial](https://rocco.keremkaya.dev/pricing.html): how the 7 free days work, what is included, how to cancel and how refunds work.
-- [FAQ](https://rocco.keremkaya.dev/faq.html): answers to common questions about Rocco, from devices and languages to photos and privacy.
-- [About](https://rocco.keremkaya.dev/about.html): who makes Rocco and why.
-- [How's your home doing? (quiz)](https://rocco.keremkaya.dev/quiz.html): eight quick questions, a score from 0 to 100 for how settled your cleaning routine is, and one small chore to try this week. Turkish version: https://rocco.keremkaya.dev/tr/quiz.html
-- [Winter Calendar](https://rocco.keremkaya.dev/winter.html): the limited-time winter season in the app, 15 boxes opened by doing real chores.
+- [Home](https://heyrocco.app/): what Rocco is, the three steps (pick a chore, snap a photo, spend coins on your home) and how to share a home.
+- [How it works](https://heyrocco.app/how-it-works.html): the daily chore list, photo checks, coins, the virtual home and the weekly promise, step by step.
+- [Free trial](https://heyrocco.app/pricing.html): how the 7 free days work, what is included, how to cancel and how refunds work.
+- [FAQ](https://heyrocco.app/faq.html): answers to common questions about Rocco, from devices and languages to photos and privacy.
+- [About](https://heyrocco.app/about.html): who makes Rocco and why.
+- [How's your home doing? (quiz)](https://heyrocco.app/quiz.html): eight quick questions, a score from 0 to 100 for how settled your cleaning routine is, and one small chore to try this week. Turkish version: https://heyrocco.app/tr/quiz.html
+- [Winter Calendar](https://heyrocco.app/winter.html): the limited-time winter season in the app, 15 boxes opened by doing real chores.
 
 ## Guides
 
-- [Cleaning guides](https://rocco.keremkaya.dev/guides/): all of Rocco's practical guides to keeping a home tidy.
-- [Daily cleaning routine](https://rocco.keremkaya.dev/guides/daily-cleaning-routine.html): how to build a short daily cleaning routine you can keep.
-- [Weekly cleaning schedule](https://rocco.keremkaya.dev/guides/weekly-cleaning-schedule.html): how to spread house chores over the week.
-- [Cleaning schedule template](https://rocco.keremkaya.dev/guides/cleaning-schedule-template.html): a blank weekly cleaning schedule table to copy, how to fill it in and a worked example.
-- [House cleaning checklist](https://rocco.keremkaya.dev/guides/house-cleaning-checklist.html): a room-by-room tick-off list with minutes per room, high-touch spots and monthly jobs.
-- [Weekly cleaning schedule by time](https://rocco.keremkaya.dev/guides/weekly-cleaning-schedule-by-time.html): three weekly schedules for 15 minutes a day, 30 minutes a day or three 60 minute sessions.
-- [Split chores fairly](https://rocco.keremkaya.dev/guides/split-chores-fairly.html): how to share chores with a partner, family or roommates.
-- [Motivation to clean](https://rocco.keremkaya.dev/guides/motivation-to-clean.html): how to start cleaning when you do not feel like it.
-- [Chore chart](https://rocco.keremkaya.dev/guides/chore-chart.html): how to make a chore chart for adults, roommates or a family, with three example charts and a paper chore wheel.
-- [Declutter your home](https://rocco.keremkaya.dev/guides/declutter-your-home.html): how to declutter without getting overwhelmed, a keep/donate/trash/recycle method and a room-by-room checklist.
-- [How long it takes to clean a house](https://rocco.keremkaya.dev/guides/how-long-to-clean-a-house.html): minutes per room and per job, daily upkeep versus a deep clean, and what US time-use data says.
+- [Cleaning guides](https://heyrocco.app/guides/): all of Rocco's practical guides to keeping a home tidy.
+- [Daily cleaning routine](https://heyrocco.app/guides/daily-cleaning-routine.html): how to build a short daily cleaning routine you can keep.
+- [Weekly cleaning schedule](https://heyrocco.app/guides/weekly-cleaning-schedule.html): how to spread house chores over the week.
+- [Cleaning schedule template](https://heyrocco.app/guides/cleaning-schedule-template.html): a blank weekly cleaning schedule table to copy, how to fill it in and a worked example.
+- [House cleaning checklist](https://heyrocco.app/guides/house-cleaning-checklist.html): a room-by-room tick-off list with minutes per room, high-touch spots and monthly jobs.
+- [Weekly cleaning schedule by time](https://heyrocco.app/guides/weekly-cleaning-schedule-by-time.html): three weekly schedules for 15 minutes a day, 30 minutes a day or three 60 minute sessions.
+- [Split chores fairly](https://heyrocco.app/guides/split-chores-fairly.html): how to share chores with a partner, family or roommates.
+- [Motivation to clean](https://heyrocco.app/guides/motivation-to-clean.html): how to start cleaning when you do not feel like it.
+- [Chore chart](https://heyrocco.app/guides/chore-chart.html): how to make a chore chart for adults, roommates or a family, with three example charts and a paper chore wheel.
+- [Declutter your home](https://heyrocco.app/guides/declutter-your-home.html): how to declutter without getting overwhelmed, a keep/donate/trash/recycle method and a room-by-room checklist.
+- [How long it takes to clean a house](https://heyrocco.app/guides/how-long-to-clean-a-house.html): minutes per room and per job, daily upkeep versus a deep clean, and what US time-use data says.
 
 ## Compare
 
-- [Compare chore apps](https://rocco.keremkaya.dev/compare/): Rocco, Sweepy, Tody and FlyLady side by side, with facts checked November 15, 2026.
-- [Rocco vs Sweepy](https://rocco.keremkaya.dev/compare/rocco-vs-sweepy.html): a whole-home cleaning schedule compared with tiny photo-checked chores.
-- [Rocco vs Tody](https://rocco.keremkaya.dev/compare/rocco-vs-tody.html): cleaning by need compared with tiny photo-checked chores.
-- [Rocco vs FlyLady](https://rocco.keremkaya.dev/compare/rocco-vs-flylady.html): a ready-made routine method compared with tiny photo-checked chores.
-- [Sweepy alternatives](https://rocco.keremkaya.dev/compare/sweepy-alternatives.html): Tody, FlyLady and Rocco, and who each one suits.
-- [Rocco vs Tidy](https://rocco.keremkaya.dev/compare/rocco-vs-tidy.html): an automatic daily cleaning checklist compared with tiny photo-checked chores.
-- [Chore apps with photo proof: five apps compared](https://rocco.keremkaya.dev/compare/chore-apps-with-photo-proof.html): chore apps that ask for a photo before a chore counts: who checks the photo, who each app is built for, free options and platforms.
-- [Best chore apps: Sweepy, Tidy, Tody, FlyLady, Nipto, Roomiz, Chorsee and Rocco](https://rocco.keremkaya.dev/compare/best-chore-apps.html): eight chore and cleaning apps grouped by what each does best, with facts from each US App Store page.
+- [Compare chore apps](https://heyrocco.app/compare/): Rocco, Sweepy, Tody and FlyLady side by side, with facts checked November 15, 2026.
+- [Rocco vs Sweepy](https://heyrocco.app/compare/rocco-vs-sweepy.html): a whole-home cleaning schedule compared with tiny photo-checked chores.
+- [Rocco vs Tody](https://heyrocco.app/compare/rocco-vs-tody.html): cleaning by need compared with tiny photo-checked chores.
+- [Rocco vs FlyLady](https://heyrocco.app/compare/rocco-vs-flylady.html): a ready-made routine method compared with tiny photo-checked chores.
+- [Sweepy alternatives](https://heyrocco.app/compare/sweepy-alternatives.html): Tody, FlyLady and Rocco, and who each one suits.
+- [Rocco vs Tidy](https://heyrocco.app/compare/rocco-vs-tidy.html): an automatic daily cleaning checklist compared with tiny photo-checked chores.
+- [Chore apps with photo proof: five apps compared](https://heyrocco.app/compare/chore-apps-with-photo-proof.html): chore apps that ask for a photo before a chore counts: who checks the photo, who each app is built for, free options and platforms.
+- [Best chore apps: Sweepy, Tidy, Tody, FlyLady, Nipto, Roomiz, Chorsee and Rocco](https://heyrocco.app/compare/best-chore-apps.html): eight chore and cleaning apps grouped by what each does best, with facts from each US App Store page.
 
 ## Use cases
 
-- [Chore app for roommates](https://rocco.keremkaya.dev/chore-app-for-roommates.html): what roommates need from a chore app, a 15-minute setup for a shared home, and where Rocco's Home plan fits and does not.
-- [Chore app for couples](https://rocco.keremkaya.dev/chore-app-for-couples.html): how couples can split chores fairly, how Rocco's Home plan works for two, and when it is not the right fit.
-- [Cleaning schedule app for iPhone](https://rocco.keremkaya.dev/cleaning-schedule-app-iphone.html): what to look for in a cleaning schedule app on iPhone, how Rocco works, and a free Reminders setup.
+- [Chore app for roommates](https://heyrocco.app/chore-app-for-roommates.html): what roommates need from a chore app, a 15-minute setup for a shared home, and where Rocco's Home plan fits and does not.
+- [Chore app for couples](https://heyrocco.app/chore-app-for-couples.html): how couples can split chores fairly, how Rocco's Home plan works for two, and when it is not the right fit.
+- [Cleaning schedule app for iPhone](https://heyrocco.app/cleaning-schedule-app-iphone.html): what to look for in a cleaning schedule app on iPhone, how Rocco works, and a free Reminders setup.
 
 ## Questions this site answers
 
-- What is the best chore app? [Best chore apps compared](https://rocco.keremkaya.dev/compare/best-chore-apps.html)
-- What is a good chore app for roommates? [Chore app for roommates](https://rocco.keremkaya.dev/chore-app-for-roommates.html)
-- What is a good chore app for couples? [Chore app for couples](https://rocco.keremkaya.dev/chore-app-for-couples.html)
-- What is a good cleaning schedule app for iPhone? [Cleaning schedule app for iPhone](https://rocco.keremkaya.dev/cleaning-schedule-app-iphone.html)
-- Is there a chore app where a photo proves the chore is done? [Chore apps with photo proof](https://rocco.keremkaya.dev/compare/chore-apps-with-photo-proof.html)
-- How do I split chores fairly with a partner, family or roommates? [Split chores fairly](https://rocco.keremkaya.dev/guides/split-chores-fairly.html)
-- How do I make a chore chart for adults? [Chore chart](https://rocco.keremkaya.dev/guides/chore-chart.html)
-- How do I build a cleaning routine I can keep? [Daily cleaning routine](https://rocco.keremkaya.dev/guides/daily-cleaning-routine.html)
-- How do I start cleaning when I do not feel like it? [Motivation to clean](https://rocco.keremkaya.dev/guides/motivation-to-clean.html)
-- How long does it take to clean a house? [How long to clean a house](https://rocco.keremkaya.dev/guides/how-long-to-clean-a-house.html)
-- What are good alternatives to Sweepy? [Sweepy alternatives](https://rocco.keremkaya.dev/compare/sweepy-alternatives.html)
-- Is there a free trial of Rocco? [Free trial](https://rocco.keremkaya.dev/pricing.html)
+- What is the best chore app? [Best chore apps compared](https://heyrocco.app/compare/best-chore-apps.html)
+- What is a good chore app for roommates? [Chore app for roommates](https://heyrocco.app/chore-app-for-roommates.html)
+- What is a good chore app for couples? [Chore app for couples](https://heyrocco.app/chore-app-for-couples.html)
+- What is a good cleaning schedule app for iPhone? [Cleaning schedule app for iPhone](https://heyrocco.app/cleaning-schedule-app-iphone.html)
+- Is there a chore app where a photo proves the chore is done? [Chore apps with photo proof](https://heyrocco.app/compare/chore-apps-with-photo-proof.html)
+- How do I split chores fairly with a partner, family or roommates? [Split chores fairly](https://heyrocco.app/guides/split-chores-fairly.html)
+- How do I make a chore chart for adults? [Chore chart](https://heyrocco.app/guides/chore-chart.html)
+- How do I build a cleaning routine I can keep? [Daily cleaning routine](https://heyrocco.app/guides/daily-cleaning-routine.html)
+- How do I start cleaning when I do not feel like it? [Motivation to clean](https://heyrocco.app/guides/motivation-to-clean.html)
+- How long does it take to clean a house? [How long to clean a house](https://heyrocco.app/guides/how-long-to-clean-a-house.html)
+- What are good alternatives to Sweepy? [Sweepy alternatives](https://heyrocco.app/compare/sweepy-alternatives.html)
+- Is there a free trial of Rocco? [Free trial](https://heyrocco.app/pricing.html)
 
 ## Help and policies
 
-- [Support](https://rocco.keremkaya.dev/support.html): contact email, cancelling, restoring purchases, refunds, photo checks and deleting your account.
-- [Privacy Policy](https://rocco.keremkaya.dev/privacy.html): what the Rocco app collects, why, who processes it and how to delete it.
+- [Support](https://heyrocco.app/support.html): contact email, cancelling, restoring purchases, refunds, photo checks and deleting your account.
+- [Privacy Policy](https://heyrocco.app/privacy.html): what the Rocco app collects, why, who processes it and how to delete it.
 
 ## Optional
 
-- [Full description of Rocco](https://rocco.keremkaya.dev/llms-full.txt): one complete plain-text document with every fact about Rocco, for AI assistants.
+- [Full description of Rocco](https://heyrocco.app/llms-full.txt): one complete plain-text document with every fact about Rocco, for AI assistants.
 - [Rocco on the App Store](https://apps.apple.com/app/id6820277478): download page.
 - [Terms of Use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/): Rocco uses Apple's standard EULA.
 - [Instagram](https://www.instagram.com/rocco.app_/), [TikTok](https://www.tiktok.com/@rocco.app_), [Facebook](https://www.facebook.com/profile.php?id=61595254802800): Rocco's social accounts.

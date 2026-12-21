@@ -4,25 +4,25 @@ Public pages for the Rocco iPhone app, served by GitHub Pages from the public re
 
 | page | file | address |
 |---|---|---|
-| Home | `index.html` | https://rocco.keremkaya.dev/ |
-| How it works | `how-it-works.html` | https://rocco.keremkaya.dev/how-it-works.html |
-| Free trial | `pricing.html` | https://rocco.keremkaya.dev/pricing.html |
-| FAQ | `faq.html` | https://rocco.keremkaya.dev/faq.html |
-| About | `about.html` | https://rocco.keremkaya.dev/about.html |
-| Guides | `guides/index.html` | https://rocco.keremkaya.dev/guides/ |
-| Guide: daily cleaning routine | `guides/daily-cleaning-routine.html` | https://rocco.keremkaya.dev/guides/daily-cleaning-routine.html |
-| Guide: weekly cleaning schedule | `guides/weekly-cleaning-schedule.html` | https://rocco.keremkaya.dev/guides/weekly-cleaning-schedule.html |
-| Guide: split chores fairly | `guides/split-chores-fairly.html` | https://rocco.keremkaya.dev/guides/split-chores-fairly.html |
-| Guide: motivation to clean | `guides/motivation-to-clean.html` | https://rocco.keremkaya.dev/guides/motivation-to-clean.html |
-| Compare | `compare/index.html` | https://rocco.keremkaya.dev/compare/ |
-| Compare: Rocco vs Sweepy | `compare/rocco-vs-sweepy.html` | https://rocco.keremkaya.dev/compare/rocco-vs-sweepy.html |
-| Compare: Rocco vs Tody | `compare/rocco-vs-tody.html` | https://rocco.keremkaya.dev/compare/rocco-vs-tody.html |
-| Compare: Rocco vs FlyLady | `compare/rocco-vs-flylady.html` | https://rocco.keremkaya.dev/compare/rocco-vs-flylady.html |
-| Compare: Sweepy alternatives | `compare/sweepy-alternatives.html` | https://rocco.keremkaya.dev/compare/sweepy-alternatives.html |
-| Quiz "How's your home doing?" (EN, TR) | `quiz.html`, `tr/quiz.html` (+ `quiz.css`, `quiz.js`, `quiz-data.js`; QR: `python3 tools/make_qr.py [pt]`; `pt` ve `quiz-data.js` `pt` alanı ASC'den gelince doldurulur) | https://rocco.keremkaya.dev/quiz.html |
-| Privacy Policy | `privacy.html` | https://rocco.keremkaya.dev/privacy.html |
-| Support | `support.html` | https://rocco.keremkaya.dev/support.html |
-| App Store redirect (noindex) | `go/index.html` | https://rocco.keremkaya.dev/go/ |
+| Home | `index.html` | https://heyrocco.app/ |
+| How it works | `how-it-works.html` | https://heyrocco.app/how-it-works.html |
+| Free trial | `pricing.html` | https://heyrocco.app/pricing.html |
+| FAQ | `faq.html` | https://heyrocco.app/faq.html |
+| About | `about.html` | https://heyrocco.app/about.html |
+| Guides | `guides/index.html` | https://heyrocco.app/guides/ |
+| Guide: daily cleaning routine | `guides/daily-cleaning-routine.html` | https://heyrocco.app/guides/daily-cleaning-routine.html |
+| Guide: weekly cleaning schedule | `guides/weekly-cleaning-schedule.html` | https://heyrocco.app/guides/weekly-cleaning-schedule.html |
+| Guide: split chores fairly | `guides/split-chores-fairly.html` | https://heyrocco.app/guides/split-chores-fairly.html |
+| Guide: motivation to clean | `guides/motivation-to-clean.html` | https://heyrocco.app/guides/motivation-to-clean.html |
+| Compare | `compare/index.html` | https://heyrocco.app/compare/ |
+| Compare: Rocco vs Sweepy | `compare/rocco-vs-sweepy.html` | https://heyrocco.app/compare/rocco-vs-sweepy.html |
+| Compare: Rocco vs Tody | `compare/rocco-vs-tody.html` | https://heyrocco.app/compare/rocco-vs-tody.html |
+| Compare: Rocco vs FlyLady | `compare/rocco-vs-flylady.html` | https://heyrocco.app/compare/rocco-vs-flylady.html |
+| Compare: Sweepy alternatives | `compare/sweepy-alternatives.html` | https://heyrocco.app/compare/sweepy-alternatives.html |
+| Quiz "How's your home doing?" (EN, TR) | `quiz.html`, `tr/quiz.html` (+ `quiz.css`, `quiz.js`, `quiz-data.js`; QR: `python3 tools/make_qr.py [pt]`; `pt` ve `quiz-data.js` `pt` alanı ASC'den gelince doldurulur) | https://heyrocco.app/quiz.html |
+| Privacy Policy | `privacy.html` | https://heyrocco.app/privacy.html |
+| Support | `support.html` | https://heyrocco.app/support.html |
+| App Store redirect (noindex) | `go/index.html` | https://heyrocco.app/go/ |
 | Not found (noindex) | `404.html` | served by GitHub Pages for any missing path |
 
 Terms of Use: Apple's standard EULA (https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).
@@ -104,27 +104,35 @@ The same facts are written in several places. Update all of them, then run `tool
 
 ### Address
 
-The site is served from its own subdomain, `https://rocco.keremkaya.dev` (GitHub Pages custom domain: the `CNAME` file in
-this folder, and a DNS-only CNAME record `rocco` -> `kxrock.github.io` in Cloudflare). The old addresses under
-`https://kxrock.github.io/rocco-website/` redirect here, so the links in the app, App Store Connect and Google Auth
-Platform keep working. Keep the DNS record "DNS only" (grey cloud): a proxied record would put Cloudflare's bot rules
-between AI crawlers and the site. `robots.txt` and `llms.txt` now sit at the host root, where crawlers look for them.
+Since 2026-12-21 the site is served from its own domain, `https://heyrocco.app` (registered at Cloudflare, renews every
+December; GitHub Pages custom domain: the `CNAME` file in this folder). DNS in Cloudflare, zone `heyrocco.app`: four A and
+four AAAA records at the apex to GitHub Pages and `www` -> `kxrock.github.io`. Keep them "DNS only" (grey cloud): a
+proxied record would put Cloudflare's bot rules between AI crawlers and the site.
 
-To move again: `bash site/tools/set-domain.sh https://new.example.com` swaps the address in every site file (pages,
-JSON-LD, sitemap, llms files, tools); then change `CNAME` and the DNS record.
+Old addresses, all still working:
+
+- `https://rocco.keremkaya.dev/*` (15 November to 21 December): the Cloudflare Worker `rocco-old-domain`
+  (`tools/old-domain/`) sends every page to the same page here with a 301. It answers
+  `/.well-known/apple-app-site-association` itself, because app versions up to 1.2.2 are tied to the old address and
+  Apple does not follow redirects for that file. Do not delete the Worker while those versions are in use.
+- `https://kxrock.github.io/rocco-website/*`: GitHub redirects it here (links in app versions up to 1.2.2, App Store
+  Connect and Google Auth Platform).
+
+To move again: `bash site/tools/set-domain.sh https://new.example.com` swaps the address in every site file; then change
+`CNAME`, `quiz-data.js` (`shareHost`), `analytics.js` (hostname), `privacy.html` (two mentions without https) and the DNS.
 
 ### Off-site setup (state on 2026-11-15)
 
 - [x] Google Search Console: Domain property `keremkaya.dev` (covers `rocco.` and the portfolio), verified by a TXT
-      record at the zone apex in Cloudflare (do not delete it). `https://rocco.keremkaya.dev/sitemap.xml` submitted,
+      record at the zone apex in Cloudflare (do not delete it). `https://heyrocco.app/sitemap.xml` submitted,
       indexing of the home page requested.
-- [x] Bing Webmaster Tools: site `https://rocco.keremkaya.dev/`, verified by the CNAME record
+- [x] Bing Webmaster Tools: site `https://heyrocco.app/`, verified by the CNAME record
       `69d3b8f0758dfbc2ea54e9909f0d858c.rocco` -> `verify.bing.com` in Cloudflare (do not delete it). Sitemap submitted.
       Bing's index also feeds Copilot and several AI search tools; its "AI Performance" report shows AI citations.
 - [x] GitHub: Enforce HTTPS is on for `kXrock/rocco-website`; `keremkaya.dev` is a verified Pages domain of the
       account (TXT record `_github-pages-challenge-kXrock` in Cloudflare, do not delete it), so no other GitHub
       account can claim a subdomain of it.
-- [ ] App Store Connect: set the Marketing URL to `https://rocco.keremkaya.dev/`.
+- [ ] App Store Connect: set the Marketing URL to `https://heyrocco.app/`.
 - [ ] Link the website from the Instagram, TikTok and Facebook profiles.
 
 ## Site analytics (PostHog, cookieless; not yet published as of 11-23)

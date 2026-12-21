@@ -34,4 +34,4 @@ Allow: /
 Disallow: /go/
 Disallow: /yt/
 
-Sitemap: https://rocco.keremkaya.dev/sitemap.xml
+Sitemap: https://heyrocco.app/sitemap.xml
