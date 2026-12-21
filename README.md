@@ -135,7 +135,8 @@ To move again: `bash site/tools/set-domain.sh https://new.example.com` swaps the
 - [x] IndexNow (Bing, Yandex and others): `publish.sh` reports the new addresses; first report 12-21, HTTP 202.
 - [x] Bing Webmaster Tools (signed in with the founder's Google account): `https://heyrocco.app/` added 12-21, verified by
       the CNAME record `6f98b6cd8699ef94677f363c7370fd88` -> `verify.bing.com` in the heyrocco.app zone (DNS only, do not
-      delete it), sitemap submitted. The old `https://rocco.keremkaya.dev/` entry is still listed.
+      delete it), sitemap submitted, all 34 pages sent by URL Submission and a first Site Scan started 12-21. New pages
+      reach Bing by IndexNow, so the URL Submission API is not needed. The old `https://rocco.keremkaya.dev/` entry is still listed.
 - [x] PostHog: nothing to change. Events from `heyrocco.app` arrive in the same project; no dashboard or insight filters
       on the old address.
 - [ ] App Store Connect with 1.2.3: Marketing URL `https://heyrocco.app/`, Support URL `https://heyrocco.app/support.html`,
