@@ -47,7 +47,7 @@
         "publisher": {
           "@id": "https://heyrocco.app/#maker"
         },
-        "dateModified": "2026-12-25",
+        "dateModified": "2026-12-26",
         "breadcrumb": {
           "@id": "https://heyrocco.app/privacy.html#breadcrumb"
         }
@@ -92,7 +92,7 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="./">Home</a> › <span>Privacy Policy</span></nav>
 
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective December 25, 2026 (website section updated December 18, 2026)</p>
+    <p class="meta">Effective December 26, 2026 (website section updated December 18, 2026)</p>
 
     <p>Rocco is an iPhone app that turns real house chores into a daily habit. This policy explains what the app collects, why,
       who helps us run it, how long we keep it and how you can delete it. Rocco is made by Kerem Kaya, an individual developer
@@ -120,7 +120,7 @@
       <tr><td><b>Chore photos</b></td><td>To check that a chore is done before coins are paid. See "How chore photos work" below.</td></tr>
       <tr><td><b>Ask Rocco</b>: your questions, Rocco's answers and, if you attach a photo, a one-sentence description of it (the photo itself goes to Google Gemini for the answer and is not stored)</td><td>To answer cleaning questions and keep your conversation.</td></tr>
       <tr><td><b>Friends and shared home</b>: your friend code, friend requests, friends, stickers and gifts you send, blocks and reports; for a shared home, its members and their items</td><td>To run the Street and the Home plan, and to keep the community safe.</td></tr>
-      <tr><td><b>Purchases</b>: subscription status, plan, renewal and expiry dates; for button packs, the store's purchase ID, product, date and whether it was refunded</td><td>To unlock the app while your subscription is active, and to add (or, after a refund, take back) the buttons you bought.</td></tr>
+      <tr><td><b>Purchases</b>: subscription status, plan, renewal and expiry dates; whether you bought lifetime access; if we showed you the one-time lifetime offer, when it was shown, why (day 5 of your week, or you had canceled), which plan you were on and when the offer ends; for button packs, the store's purchase ID, product, date and whether it was refunded</td><td>To unlock the app while your subscription is active or if you have lifetime access, to show the lifetime offer only once and with the same end time on every phone, and to add (or, after a refund, take back) the buttons you bought.</td></tr>
       <tr><td><b>Usage records for AI requests</b>: time, model and size of each photo check or Ask Rocco request</td><td>To limit daily use and control costs.</td></tr>
       <tr><td><b>Usage events</b>: short records of actions in the app, never their content. See "Usage analytics" below</td><td>To learn which parts of Rocco work and improve them. You can turn this off.</td></tr>
       <tr><td><b>Ad measurement</b>: app opens and installs, that you signed in, that you started a free trial or subscribed (with the product, currency and price), that you finished your first chore, basic device details (such as device type and iOS version), your IP address, an anonymous app-install ID and, only if you allow tracking when iOS asks, your advertising identifier. See "Ad measurement" below</td><td>To tell whether a Rocco ad on Facebook or Instagram led to an install, so we can spend less on ads that do not work. You can turn this off.</td></tr>
@@ -168,14 +168,15 @@
       <b>Settings &gt; Share usage data</b>; then neither the app nor our server sends usage events for your account.</p>
     <ul>
       <li><b>What is sent</b>: short events about actions, for example that the app was opened, a chore was started or completed,
-        a photo check passed or asked for another try, a subscription or button pack was bought and which plan, the wardrobe or
+        a photo check passed or asked for another try, a subscription, lifetime access or button pack was bought and which plan, a purchase did not go through (with the store's short error message), the lifetime offer was opened or closed, which set of plans you were shown while we test prices, the wardrobe or
         the shop was opened, an item or outfit was bought (its catalog ID, category and price), a friend was added, a home code
         was shared or used, a question was asked to Rocco, or a reminder was opened (its type). Also a summary of your first-day
         answers (for example your daily minutes, home style and rhythm), and technical details: the app version and build, operating system name (iOS),
         device type, whether it is a simulator, screen size, language, time zone, the analytics library version and a session
         ID. The device name, model and iOS version are not sent.</li>
       <li><b>Usage profile</b>: with your account we also keep your plan, how many people share your home, the
-        app language and whether purchases come from Apple's test store.</li>
+        app language, whether notifications are allowed, which Rocco widgets you added, who you said you live with, where you said
+        you heard about Rocco, and whether purchases come from Apple's test store.</li>
       <li><b>Never sent</b>: names, your conversations with Rocco, photos, friend or home codes, email addresses, links or
         anything else you type.</li>
       <li><b>Identifier</b>: your Rocco account ID. Before you sign in, events carry a random ID made by the app, which is linked
@@ -183,8 +184,9 @@
         companies' apps or websites.</li>
       <li>Your IP address is not stored, and we do not use it to find your location.</li>
       <li>When you delete your account, your usage events are deleted from PostHog too, within 30 days. While deleting, we count
-        one last event that is not linked to your account: the screen you deleted from, your plan type, and how many days ago you
-        opened the account. It carries no account ID, name or device details, and it is not sent if you turned usage sharing off.</li>
+        one last event that is not linked to your account: the screen you deleted from, your plan type, whether you had finished
+        setup, whether purchases came from Apple's test store, and how many days ago you opened the account. It carries no account ID, no name
+        and no device name or model, only the technical details listed under "What is sent". It is not sent if you turned usage sharing off.</li>
     </ul>
 
     <h2 id="website">This website</h2>
@@ -218,7 +220,7 @@
       <tr><td>Supabase (servers in the United States)</td><td>Our database, sign-in and server functions.</td></tr>
       <tr><td>Google (Gemini API, Google Sign-In)</td><td>Checks chore photos, answers Ask Rocco, and signs you in if you choose Google.</td></tr>
       <tr><td>Apple (Sign in with Apple, App Store)</td><td>Signs you in if you choose Apple and handles all payments. We never see your payment details.</td></tr>
-      <tr><td>RevenueCat</td><td>Keeps track of your subscription and button pack purchases. It receives your purchase information and an account ID, not your name or photos.</td></tr>
+      <tr><td>RevenueCat</td><td>Keeps track of your subscription, lifetime and button pack purchases. It receives your purchase information and an account ID, not your name or photos.</td></tr>
       <tr><td>Meta Platforms, Inc. (Meta SDK)</td><td>Measures whether a Rocco ad on Facebook or Instagram led to an install, a sign-in, a free trial or a subscription, and that you finished your first chore. See "Ad measurement" above.</td></tr>
       <tr><td>PostHog (servers in the EU, Frankfurt)</td><td>Counts how the app is used (product analytics). It receives the usage events described above and an account ID, never your name, conversations, photos or codes.</td></tr>
     </table>
@@ -228,7 +230,7 @@
 
     <h2>How long we keep data</h2>
     <ul>
-      <li>Your account, profile, game data, friends and Ask Rocco history: until you delete your account.</li>
+      <li>Your account, profile, game data, friends, Ask Rocco history and the record of the lifetime offer: until you delete your account.</li>
       <li>Chore check records: 60 days.</li>
       <li>Chore history for quick jobs (kind, latest name, days): until you delete your account.</li>
       <li>AI cost records (which feature was used, token counts and an estimated cost, never your photo, question or answer):
