@@ -11,6 +11,7 @@ Public pages for the Rocco iPhone app, served by GitHub Pages from the public re
 | About | `about.html` | https://heyrocco.app/about.html |
 | Guides | `guides/index.html` | https://heyrocco.app/guides/ |
 | Guide: daily cleaning routine | `guides/daily-cleaning-routine.html` | https://heyrocco.app/guides/daily-cleaning-routine.html |
+| Tool: cleaning schedule maker (`schedule.js`, `schedule.css`; runs only in the browser, sends nothing) and blank template | `guides/cleaning-schedule-template.html` | https://heyrocco.app/guides/cleaning-schedule-template.html |
 | Guide: weekly cleaning schedule | `guides/weekly-cleaning-schedule.html` | https://heyrocco.app/guides/weekly-cleaning-schedule.html |
 | Guide: split chores fairly | `guides/split-chores-fairly.html` | https://heyrocco.app/guides/split-chores-fairly.html |
 | Guide: motivation to clean | `guides/motivation-to-clean.html` | https://heyrocco.app/guides/motivation-to-clean.html |

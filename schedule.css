@@ -1,0 +1,62 @@
+/* Haftalık temizlik planı aracı (guides/cleaning-schedule-template.html). Ortak parçalar style.css'te. */
+.plan { margin: 40px 0 0; scroll-margin-top: 90px; }
+.page .plan > h2 { margin-top: 0; }
+.plan-form { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px 16px; padding: 26px 28px; background: var(--mist); border-radius: 18px; }
+.plan-form label, .plan-form legend { font-size: 15px; font-weight: 700; padding: 0; }
+.plan-form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.plan-form .full { grid-column: 1 / -1; }
+.plan-form select, .plan-form input[type="text"] { display: block; width: 100%; min-height: 48px; margin-top: 8px; padding: 0 14px; border: 1.5px solid transparent; border-radius: 12px; background-color: var(--paper); color: var(--ink); font: 400 17px var(--sans); }
+.plan-form select { -webkit-appearance: none; appearance: none; padding-right: 36px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%2315162e' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; }
+.plan-form input[type="text"]::placeholder { color: #6e7190; }
+.plan-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; margin-top: 8px; }
+.plan-extras { display: flex; gap: 8px; margin-top: 8px; }
+.pick { position: relative; }
+.pick input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.pick span { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 16px; border: 1.5px solid transparent; border-radius: 12px; background: var(--paper); color: var(--soft); font-size: 16px; font-weight: 400; }
+.plan-days .pick span { padding: 0; }
+.pick input:checked + span { background: var(--ink); color: #fff; font-weight: 700; }
+.pick input:hover:not(:checked) + span { border-color: #b9bcd4; }
+.pick input:focus-visible + span { outline: 3px solid var(--link); outline-offset: 2px; }
+
+.plan-out { margin-top: 36px; }
+.page .plan-sum { font-size: 19px; margin: 0 0 14px; }
+.page .plan-week { list-style: none; padding: 0; margin: 0; border-top: 1.5px solid var(--ink); }
+.page .plan-week > li { display: grid; grid-template-columns: 172px 1fr; gap: 0 20px; margin: 0; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.plan-week b, .plan-week .who { display: block; }
+.plan-week .who { color: var(--soft); font-size: 15px; }
+.page .plan-week ul { list-style: none; padding: 0; margin: 0; }
+.page .plan-week ul li { display: flex; align-items: center; gap: 12px; margin: 0; min-height: 34px; line-height: 1.35; }
+.plan-week .job { flex: 1; min-width: 0; }
+.plan-week .min { flex: none; color: var(--soft); font-size: 15px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.plan-week select { flex: none; min-height: 34px; padding: 0 6px; border: 1px solid transparent; border-radius: 8px; background: var(--paper); color: var(--soft); font: 400 15px var(--sans); cursor: pointer; }
+.plan-week select:hover { border-color: #b9bcd4; }
+.page .plan-more { margin: 20px 0 0; font-size: 17px; }
+.plan-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 26px; }
+.plan-actions .btn { min-height: 48px; }
+.plan-actions .ghost { background: var(--mist); color: var(--ink); }
+.plan-actions .ghost:hover { background: #e6e8f3; }
+.plan-reset { border: 0; padding: 8px 4px; background: none; color: var(--link); font: 400 16px var(--sans); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.page .plan-note { margin: 14px 0 0; font-size: 15px; color: var(--soft); }
+.plan-title { display: none; }
+
+@media (max-width: 720px) {
+  .plan-form { grid-template-columns: 1fr 1fr; padding: 22px 18px; }
+  .plan-form .wide, .plan-form .names { grid-column: 1 / -1; }
+  .plan-days { gap: 5px; }
+  .plan-days .pick span { font-size: 15px; }
+  .page .plan-week > li { grid-template-columns: 1fr; gap: 8px; }
+  .plan-week .head { display: flex; align-items: baseline; gap: 10px; }
+  .plan-week select { min-height: 40px; font-size: 16px; }
+  .page .plan-week ul li { min-height: 46px; padding: 5px 0; }
+}
+/* "Print" düğmesi yalnız planı basar; tarayıcının kendi yazdırması bütün sayfayı */
+@media print {
+  .print-plan .top, .print-plan .foot, .print-plan .skip, .print-plan .crumbs, .print-plan main > .get,
+  .print-plan article > :not(.plan), .print-plan .plan > :not(.plan-out),
+  .print-plan .plan-actions, .print-plan .plan-note, .print-plan .plan-week select { display: none !important; }
+  .print-plan .page { max-width: none; padding: 0; }
+  .print-plan .plan, .print-plan .plan-out { margin: 0; }
+  .print-plan .plan-title { display: block; margin: 0 0 6px; font-size: 26px; font-weight: 700; }
+  .print-plan .plan-week .job::before { content: ""; display: inline-block; width: 13px; height: 13px; margin-right: 10px; border: 1.3px solid #000; border-radius: 3px; vertical-align: -1px; }
+  .print-plan .plan-week > li { break-inside: avoid; grid-template-columns: 172px 1fr !important; }
+}

@@ -28,7 +28,7 @@ Key facts (as of November 15, 2026):
 - [Cleaning guides](https://heyrocco.app/guides/): all of Rocco's practical guides to keeping a home tidy.
 - [Daily cleaning routine](https://heyrocco.app/guides/daily-cleaning-routine.html): how to build a short daily cleaning routine you can keep.
 - [Weekly cleaning schedule](https://heyrocco.app/guides/weekly-cleaning-schedule.html): how to spread house chores over the week.
-- [Cleaning schedule template](https://heyrocco.app/guides/cleaning-schedule-template.html): a blank weekly cleaning schedule table to copy, how to fill it in and a worked example.
+- [Cleaning schedule maker](https://heyrocco.app/guides/cleaning-schedule-template.html): a free tool that builds a weekly cleaning schedule from your rooms, cleaning days and minutes, to print, copy or add to a calendar. Also a blank template and a worked example.
 - [House cleaning checklist](https://heyrocco.app/guides/house-cleaning-checklist.html): a room-by-room tick-off list with minutes per room, high-touch spots and monthly jobs.
 - [Weekly cleaning schedule by time](https://heyrocco.app/guides/weekly-cleaning-schedule-by-time.html): three weekly schedules for 15 minutes a day, 30 minutes a day or three 60 minute sessions.
 - [Split chores fairly](https://heyrocco.app/guides/split-chores-fairly.html): how to share chores with a partner, family or roommates.
